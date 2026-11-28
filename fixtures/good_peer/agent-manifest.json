@@ -1,0 +1,15 @@
+{
+  "brand": "Harbor Library",
+  "networks": [
+    {
+      "name": "harbor_library",
+      "front_man": "library_desk",
+      "hocon": "./harbor_library.network.json",
+      "description": "Answers questions about Harbor Library opening hours and services."
+    }
+  ],
+  "llm_router": { "base_url": "https://api.otari.ai/api/v1", "byok_router": "https://api.otari.ai/api/v1", "mock": false },
+  "allowed_peers": [],
+  "peer_policy": { "mode": "closed", "deny_origins": [], "note": "Local agents only." },
+  "deployment": { "mode": "static" }
+}

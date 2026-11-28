@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "note": "Known open agentic websites. Sources: docs/agentic_websites.md in cognizant-ai-labs/agentic-web, and sites that publish an agent-manifest.json. Add yours with a pull request.",
+  "sites": [
+    {
+      "id": "agentlint",
+      "name": "AgentLint",
+      "description": "Checks open agentic websites against the MVP spec and explains how to fix them.",
+      "networkUrl": "./agentlint",
+      "source": "this site"
+    },
+    {
+      "id": "wwaw-widget",
+      "name": "The Open Agentic Web Challenge",
+      "description": "Answers questions about the Open Agentic Web and how to participate in the challenge.",
+      "networkUrl": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+      "source": "docs/agentic_websites.md"
+    },
+    {
+      "id": "demo-good",
+      "name": "Demo: Harbor Library (conforming)",
+      "description": "A small two-agent library helper that conforms. Shipped with AgentLint for demos.",
+      "networkUrl": "./fixtures/good_peer/harbor_library",
+      "source": "AgentLint fixture"
+    },
+    {
+      "id": "demo-broken",
+      "name": "Demo: Broken Bakery (common mistakes)",
+      "description": "A bakery site with the mistakes AgentLint sees most: wrong front_man, an include directive, a leaked key, no links.json.",
+      "networkUrl": "./fixtures/broken_peer/broken_bakery",
+      "source": "AgentLint fixture"
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+# AgentLint — can other agents actually call your agentic website?
+
+AgentLint is an **open agentic website** that checks other open agentic websites against the
+[Minimum Viable Specification for a Worldwide Agentic Web](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md)
+(Profile 0.2), and an in-browser agent network that explains every failure with the spec
+text behind it and the exact fix.
+
+**Why:** an agentic website is only useful if *other* sites' browsers can load it. Most
+failures are invisible from your own origin: a missing `Access-Control-Allow-Origin`
+header, a `front_man` that does not match, an `include` left in the HOCON, a key pasted
+into the manifest. AgentLint loads a network exactly as a calling browser does and tells
+you. (At the time of writing, even the challenge's own listed widget cannot be read
+cross-origin because it sends no CORS header; AgentLint catches that in one click.)
+
+## What it does
+
+- **Checker (no key, no LLM):** 28 checks with ids (`URL-01`, `MAN-01…08`, `NET-01…14`,
+  `LNK-01/02`, `SEC-01`, `BRG-01`, `DSC-01`), each tied to a spec section and graded
+  MUST / SHOULD / MAY. MUST failures mean "fails Stage One conformance". It reuses the
+  reference runtime's own HOCON parser and network validator, so a pass here means the
+  runtime will accept the network.
+- **Runs in your browser** from your origin: a real cross-origin test of CORS. Only public
+  `GET` requests with `credentials: "omit"`; the page lists every origin it contacted.
+- **Report outputs:** Markdown (paste into an issue or PR), JSON, and an SVG badge.
+- **Directory** of known agentic websites, each checkable in one click.
+- **Ask AgentLint:** a two-agent network (`agentlint_assistant` front agent +
+  `spec_expert` specialist) running in the browser on the visitor's own LLM key (BYOK).
+  Site actions exposed as tools: `get_report`, `explain_check`, `search_spec`,
+  `list_directory` (read) and `check_site` (contacts another origin, so the browser asks
+  the visitor to approve the destination first; a declined check sends nothing).
+- **CLI for CI:** the same checker in Node, reading exact CORS headers:
+
+  ```sh
+  node cli/agentlint.mjs https://your.site/agents/your_network            # text
+  node cli/agentlint.mjs https://your.site/ --markdown                     # first network
+  node cli/agentlint.mjs https://your.site/agents/x --json --strict        # exit 1 on MUST fail (or any warning)
+  ```
+
+- **AgentLint is itself conformant** and callable: `agent-manifest.json`,
+  `agentlint.network.json`, `links.json`, `.well-known/nsdeploy*.json`, `bridge/`.
+
+## Run it locally
+
+Node.js 22+. No dependencies.
+
+```sh
+node scripts/serve_site.mjs . --port 8090      # http://127.0.0.1:8090/
+npm test                                       # 26 tests: checker + site actions + dialog + agents (scripted model)
+sh scripts/smoke.sh                            # serves site + 2 demo peers on 3 origins and lints them
+```
+
+Try the cross-origin demo in the browser: run the smoke servers (or
+`node scripts/serve_site.mjs fixtures/good_peer --port 8091` and `... fixtures/broken_peer --port 8092`),
+open http://127.0.0.1:8090/ and check `http://localhost:8091/harbor_library` and
+`http://localhost:8092/broken_bakery`.
+
+To chat, open **⚙ AI model settings** in "Ask AgentLint" and enter a key for an
+OpenAI-compatible router that allows browser calls (hosted Otari
+`https://api.otari.ai/api/v1` with `alibaba/qwen-3.5-35b-a3b` is the default; OpenAI or
+OpenRouter also work). The key stays in this browser and is sent only to that router.
+
+## Layout
+
+```text
+index.html, styles.css, app.js     page + checker UI (App.page is shared by the UI and the agent tools)
+lint/core.mjs                      the checker (browser + Node)
+lint/rules.mjs                     check catalog: level, spec section, fix
+lint/report.mjs                    Markdown / text / badge / compact (agent) output
+cli/agentlint.mjs                  CLI
+site-actions.js, site.js           website_* tools and the confirmation dialog
+agentlint.hocon                    source of agentlint.network.json (built with the agentify-website skill)
+agent-manifest.json, links.json    published agent artifacts; agent-mcp.json, .well-known/, bridge/ are generated
+spec/spec-sections.json            MVP spec split into sections (scripts/build_spec_index.mjs)
+directory.json                     known agentic websites
+fixtures/good_peer, broken_peer    demo peer sites (the broken one's key is fake)
+runtime/                           reference browser runtime, unchanged (Apache-2.0, nsdeploy 53a787c + skill edits)
+tests/                             node --test suites
+_headers                           CORS headers for Netlify / Cloudflare Pages (GitHub Pages sends them already)
+```
+
+Rebuild the network after editing `agentlint.hocon` or the manifest (needs a checkout of
+cognizant-ai-labs/agentic-web next to this folder):
+
+```sh
+node ../skills/agentify-website/scripts/build_network.mjs agentlint.hocon --manifest agent-manifest.json
+```
+
+## Hosting
+
+Any static host over HTTPS. Public agent files must send `Access-Control-Allow-Origin: *`
+(`_headers` covers Netlify / Cloudflare Pages; GitHub Pages does it by default). After
+deploying, AgentLint can check itself from another origin with the CLI.
+
+## Limits
+
+- From a browser, "blocked by CORS" and "host unreachable" look the same; the CLI tells them apart.
+- `NET-12` (peer rule) is a heuristic on the front agent's instructions.
+- The checker covers the published artifacts and runtime validation. It does not run the
+  target's agents or call its MCP servers.
+
+## License
+
+Apache-2.0. `runtime/` and `scripts/serve_site.mjs` come from
+[cognizant-ai-labs/agentic-web](https://github.com/cognizant-ai-labs/agentic-web) (Apache-2.0).

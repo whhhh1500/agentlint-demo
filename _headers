@@ -1,0 +1,19 @@
+# Netlify / Cloudflare Pages headers. GitHub Pages already sends
+# Access-Control-Allow-Origin: * on every file.
+/agent-manifest.json
+  Access-Control-Allow-Origin: *
+/agentlint.network.json
+  Access-Control-Allow-Origin: *
+/links.json
+  Access-Control-Allow-Origin: *
+/agent-mcp.json
+  Access-Control-Allow-Origin: *
+/.well-known/*
+  Access-Control-Allow-Origin: *
+/fixtures/*
+  Access-Control-Allow-Origin: *
+/runtime/sandbox-worker.js
+  Content-Security-Policy: default-src 'none'; script-src blob:; connect-src 'none'; worker-src 'none'
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

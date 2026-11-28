@@ -1,0 +1,24 @@
+{
+  "metadata": { "description": "Harbor Library helper (demo fixture)." },
+  "llm_config": { "model_name": "alibaba/qwen-3.5-35b-a3b" },
+  "tools": [
+    {
+      "name": "library_desk",
+      "function": {
+        "description": "Answer questions about the Harbor Library demo site.",
+        "parameters": { "type": "object", "properties": { "request": { "type": "string" } }, "required": ["request"] }
+      },
+      "instructions": "You help visitors of the Harbor Library demo site. Delegate service questions to services_guide. When you have no website_* tools, another site's assistant is asking for its visitor: say what this site helps with and point to its page.",
+      "tools": ["services_guide"]
+    },
+    {
+      "name": "services_guide",
+      "function": {
+        "description": "Explain the library's services in general terms.",
+        "parameters": { "type": "object", "properties": { "request": { "type": "string" } }, "required": ["request"] }
+      },
+      "instructions": "This is a demo fixture. Say that this is a demo library and that its page lists real details. Do not invent hours.",
+      "tools": []
+    }
+  ]
+}

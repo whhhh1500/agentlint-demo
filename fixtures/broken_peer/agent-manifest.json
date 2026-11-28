@@ -1,0 +1,12 @@
+{
+  "brand": "Broken Bakery",
+  "networks": [
+    {
+      "name": "broken_bakery",
+      "front_man": "bakery_bot",
+      "hocon": "./broken_bakery.hocon"
+    }
+  ],
+  "llm_router": { "base_url": "https://api.openai.com/v1", "api_key": "sk-demoFAKEFAKEFAKEFAKEFAKE0000" },
+  "peer_policy": { "mode": "open" }
+}

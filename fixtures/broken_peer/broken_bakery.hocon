@@ -1,0 +1,19 @@
+# Demo fixture with common mistakes. The key above is fake.
+include "aaosa.hocon"
+{
+  "demo_mode": "Make up a realistic response.",
+  "tools": [
+    {
+      "name": "front_desk",
+      "function": { "description": "Bakery questions." },
+      "instructions": "Answer bakery questions. ${aaosa_instructions}",
+      "tools": ["menu_agent", "https://delivery.example/dispatch"]
+    },
+    {
+      "name": "menu_agent",
+      "function": {},
+      "instructions": "Make up a realistic response about cakes.",
+      "tools": []
+    }
+  ]
+}

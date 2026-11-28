@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AgentLint — conformance checker for the Open Agentic Web</title>
+  <meta name="description" content="Check whether an open agentic website conforms to the Worldwide Agentic Web MVP spec, and ask an in-browser agent how to fix it.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="brand"><img src="favicon.svg" alt="" width="28" height="28"> AgentLint</p>
+      <nav><a href="#checker">Check a site</a> <a href="#directory">Directory</a> <a href="#assistant">Ask the agent</a> <a href="#cli">CLI &amp; CI</a></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <h1>Can other agents actually call your agentic website?</h1>
+      <p>AgentLint checks a published agent network the way a calling browser loads it: the manifest, the network definition, CORS, peer policy, links and leaked keys, against the <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/worldwide_agentic_web_mvp_spec.md">Minimum Viable Specification, Profile 0.2</a>. Every check runs in your browser. No key needed.</p>
+    </section>
+
+    <section id="checker" class="card" aria-labelledby="checker-heading">
+      <h2 id="checker-heading">Check a site</h2>
+      <form id="check-form">
+        <label for="target-url">Network URL or site URL</label>
+        <div class="row">
+          <input id="target-url" name="url" type="url" inputmode="url" autocomplete="url" placeholder="https://example.org/agents/my_network" required>
+          <button id="check-button" type="submit">Run check</button>
+        </div>
+        <p id="contact-hint" class="hint"></p>
+        <p class="examples">Try:
+          <button type="button" class="chip" data-example="./agentlint">This site</button>
+          <button type="button" class="chip" data-example="./fixtures/good_peer/harbor_library">Demo: conforming</button>
+          <button type="button" class="chip" data-example="./fixtures/broken_peer/broken_bakery">Demo: broken</button>
+          <button type="button" class="chip" data-example="https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget">Challenge widget</button>
+        </p>
+      </form>
+      <p id="check-status" role="status" aria-live="polite"></p>
+
+      <div id="results" hidden>
+        <div class="summary">
+          <div>
+            <p id="verdict" class="verdict"></p>
+            <p class="url"><code id="checked-url"></code></p>
+            <p id="checked-meta" class="hint"></p>
+          </div>
+          <div class="scorebox">
+            <p id="score" class="score"></p>
+            <img id="badge" alt="Conformance badge">
+          </div>
+        </div>
+        <div class="actions">
+          <button type="button" id="copy-md" class="secondary">Copy Markdown report</button>
+          <button type="button" id="copy-badge" class="secondary">Copy badge SVG</button>
+          <button type="button" id="download-json" class="secondary">Download JSON</button>
+        </div>
+        <table class="checks">
+          <thead><tr><th>Result</th><th>Check</th><th>What AgentLint found</th><th>Level</th></tr></thead>
+          <tbody id="checks-body"></tbody>
+        </table>
+        <p class="hint">MUST failures block Stage One conformance. SHOULD items are warnings. From a browser, a blocked cross-origin read can mean missing CORS headers or an unreachable host; the CLI tells them apart.</p>
+      </div>
+    </section>
+
+    <section id="directory" class="card" aria-labelledby="directory-heading">
+      <h2 id="directory-heading">Directory of agentic websites</h2>
+      <p>Known open agentic websites, from the challenge repository and AgentLint's demos. Check any of them in one click.</p>
+      <ul id="directory-list" class="directory"><li>Loading…</li></ul>
+    </section>
+
+    <section id="assistant" class="assistant card" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask AgentLint</h2>
+      <p>The AgentLint agent reads your latest report, explains each failure with the spec text behind it, and can run a check for you after you approve the site it contacts.</p>
+      <p class="assistant-note">Your messages and this page's report go to the LLM provider you choose in the settings below. Your key stays in this browser and is sent only to that provider. You approve every contact with another site before it happens.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the checker above.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+
+    <section id="cli" class="card" aria-labelledby="cli-heading">
+      <h2 id="cli-heading">CLI &amp; CI</h2>
+      <p>The same checks run from a terminal or a CI job, with exact CORS headers:</p>
+      <pre><code>node cli/agentlint.mjs https://your.site/agents/your_network --markdown
+node cli/agentlint.mjs https://your.site/ --json --strict   # exit 1 on any MUST failure</code></pre>
+      <p>Other agentic websites can also run AgentLint's network: its manifest is <a href="agent-manifest.json"><code>agent-manifest.json</code></a> and its network URL is <code id="own-network-url">./agentlint</code>.</p>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <p>Open source (Apache-2.0). Built on the open agentic web reference runtime. Not affiliated with the challenge sponsors.</p>
+  </footer>
+</body>
+</html>
