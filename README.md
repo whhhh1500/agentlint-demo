@@ -5,6 +5,8 @@ AgentLint is an **open agentic website** that checks other open agentic websites
 (Profile 0.2), and an in-browser agent network that explains every failure with the spec
 text behind it and the exact fix.
 
+**Live:** https://whhhh1500.github.io/agentlint-demo/ (network URL: `https://whhhh1500.github.io/agentlint-demo/agentlint`)
+
 **Why:** an agentic website is only useful if *other* sites' browsers can load it. Most
 failures are invisible from your own origin: a missing `Access-Control-Allow-Origin`
 header, a `front_man` that does not match, an `include` left in the HOCON, a key pasted
