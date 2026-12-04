@@ -1,0 +1,46 @@
+AgentLint · https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget
+Does not conform yet · score 80/100 · 19 pass, 2 fail, 4 warn, 1 skipped
+
+PASS URL-01 [must] Network URL names one network over HTTPS
+PASS MAN-01 [must] agent-manifest.json is published at the site base
+FAIL MAN-02 [must] Other origins can read agent-manifest.json (CORS)
+       agent-manifest.json sends no Access-Control-Allow-Origin for https://agentlint-caller.example; browsers on other sites cannot read it.
+       fix: Send `Access-Control-Allow-Origin: *` on agent-manifest.json. On Netlify or Cloudflare Pages use a _headers file; on GitHub Pages the header is already sent; on Apache use `Header set Access-Control-Allow-Origin "*"` for the file.
+PASS MAN-03 [must] agent-manifest.json is valid JSON
+PASS MAN-04 [must] Each manifest network has name, front_man and hocon
+PASS MAN-05 [must] The requested network name matches a manifest entry exactly
+PASS MAN-06 [must] The manifest publishes LLM router metadata
+PASS MAN-07 [must] The manifest publishes a peer policy
+WARN MAN-08 [should] Peer policy is closed with explicit allowed peers
+       Mode is "open".
+       fix: Use `peer_policy.mode: "closed"` and list each partner and MCP origin in `allowed_peers`, so a model cannot steer the runtime to arbitrary sites.
+PASS NET-01 [must] The network definition is published
+FAIL NET-02 [must] Other origins can read the network definition (CORS)
+       the network definition sends no Access-Control-Allow-Origin for https://agentlint-caller.example; browsers on other sites cannot read it.
+       fix: Send `Access-Control-Allow-Origin: *` on the network definition file, exactly as on the manifest.
+PASS NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON
+PASS NET-04 [must] The network passes the reference runtime's validator
+PASS NET-05 [must] The manifest front_man is the network's front agent
+WARN NET-06 [must] Every agent has a function description and a tools list
+       Descriptions and instructions present. No tools list on: initiative_guide, challenge_guide, participation_guide (add "tools": [] to be explicit).
+PASS NET-07 [should] Callable agents expose JSON Schema inputs
+PASS NET-08 [must] No server-only executable tools
+PASS NET-09 [must] External peers and MCP servers are allowed by the peer policy
+PASS NET-10 [should] At least two agents (front agent plus a specialist)
+PASS NET-11 [should] Agents are grounded (no demo mode, no invented results)
+WARN NET-12 [should] The front agent knows what to do when another site runs it
+       No rule for being run by another site was found in the front agent's instructions (heuristic).
+       fix: When another site loads your network, your website_* tools are absent. Add a rule telling the front agent to describe what the site offers and point to its page instead of reporting a missing integration.
+PASS NET-13 [should] The network names a model hint
+INFO NET-14 [may] Private context (sly_data) fields are explicitly allowed
+       No allow rules: no private context passes between networks (safe default).
+WARN LNK-01 [should] links.json is published and readable by other origins
+       links.json loads but other origins cannot read it, so callers ignore it.
+       fix: Publish links.json next to the manifest, for example `{"version": 1, "networks": {"<network>": {}}}`, with `Access-Control-Allow-Origin: *`.
+PASS LNK-02 [should] links.json bindings point to valid peer-network URLs
+PASS SEC-01 [must] No credentials in published artifacts
+SKIP BRG-01 [should] The action bridge page loads for callers
+       The manifest declares no site actions.
+INFO DSC-01 [may] Optional .well-known discovery metadata
+       No .well-known/nsdeploy.json (optional).
+       fix: Optionally publish `.well-known/nsdeploy.json` so crawlers and registries can find your networks.

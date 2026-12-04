@@ -1,0 +1,81 @@
+{
+ "self": {
+  "exit": 0,
+  "text": "AgentLint \u00b7 https://whhhh1500.github.io/agentlint-demo/agentlint\nConforms to MVP Profile 0.2 \u00b7 score 100/100 \u00b7 27 pass, 0 fail, 0 warn, 0 skipped\n\nPASS URL-01 [must] Network URL names one network over HTTPS\nPASS MAN-01 [must] agent-manifest.json is published at the site base\nPASS MAN-02 [must] Other origins can read agent-manifest.json (CORS)\nPASS MAN-03 [must] agent-manifest.json is valid JSON\nPASS MAN-04 [must] Each manifest network has name, front_man and hocon\nPASS MAN-05 [must] The requested network name matches a manifest entry exactly\nPASS MAN-06 [must] The manifest publishes LLM router metadata\nPASS MAN-07 [must] The manifest publishes a peer policy\nPASS MAN-08 [should] Peer policy is closed with explicit allowed peers\nPASS NET-01 [must] The network definition is published\nPASS NET-02 [must] Other origins can read the network definition (CORS)\nPASS NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON\nPASS NET-04 [must] The network passes the reference runtime's validator\nPASS NET-05 [must] The manifest front_man is the network's front agent\nPASS NET-06 [must] Every agent has a function description and a tools list\nPASS NET-07 [should] Callable agents expose JSON Schema inputs\nPASS NET-08 [must] No server-only executable tools\nPASS NET-09 [must] External peers and MCP servers are allowed by the peer policy\nPASS NET-10 [should] At least two agents (front agent plus a specialist)\nPASS NET-11 [should] Agents are grounded (no demo mode, no invented results)\nPASS NET-12 [should] The front agent knows what to do when another site runs it\nPASS NET-13 [should] The network names a model hint\nINFO NET-14 [may] Private context (sly_data) fields are explicitly allowed\n       No allow rules: no private context passes between networks (safe default).\nPASS LNK-01 [should] links.json is published and readable by other origins\nPASS LNK-02 [should] links.json bindings point to valid peer-network URLs\nPASS SEC-01 [must] No credentials in published artifacts\nPASS BRG-01 [should] The action bridge page loads for callers\nPASS DSC-01 [may] Optional .well-known discovery metadata\n",
+  "head": "Conforms to MVP Profile 0.2 \u00b7 score 100/100 \u00b7 27 pass, 0 fail, 0 warn, 0 skipped"
+ },
+ "broken": {
+  "exit": 1,
+  "text": "AgentLint \u00b7 https://whhhh1500.github.io/agentlint-demo/fixtures/broken_peer/broken_bakery\nDoes not conform yet \u00b7 score 68/100 \u00b7 14 pass, 4 fail, 6 warn, 2 skipped\n\nPASS URL-01 [must] Network URL names one network over HTTPS\nPASS MAN-01 [must] agent-manifest.json is published at the site base\nPASS MAN-02 [must] Other origins can read agent-manifest.json (CORS)\nPASS MAN-03 [must] agent-manifest.json is valid JSON\nPASS MAN-04 [must] Each manifest network has name, front_man and hocon\nPASS MAN-05 [must] The requested network name matches a manifest entry exactly\nPASS MAN-06 [must] The manifest publishes LLM router metadata\nPASS MAN-07 [must] The manifest publishes a peer policy\nWARN MAN-08 [should] Peer policy is closed with explicit allowed peers\n       Mode is \"open\".\n       fix: Use `peer_policy.mode: \"closed\"` and list each partner and MCP origin in `allowed_peers`, so a model cannot steer the runtime to arbitrary sites.\nPASS NET-01 [must] The network definition is published\nPASS NET-02 [must] Other origins can read the network definition (CORS)\nFAIL NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON\n       Contains an include directive. It only parses after removing them (HOCON parse error at line 2:9: expected ':' or '=' after key 'include'); the remaining checks use that version.\n       fix: Publish the fully resolved JSON form (for example <network>.network.json). Remove `include` directives and `${...}` substitutions before publishing.\nPASS NET-04 [must] The network passes the reference runtime's validator\nFAIL NET-05 [must] The manifest front_man is the network's front agent\n       Manifest says \"bakery_bot\", but the network's front agent is \"front_desk\".\n       fix: Set `front_man` in the manifest to the agent that no other agent calls (the network's entry point).\nFAIL NET-06 [must] Every agent has a function description and a tools list\n       No function.description: menu_agent.\n       fix: Give each agent `function.description` and `tools` (an empty list is fine). LLM agents also need `instructions`.\nWARN NET-07 [should] Callable agents expose JSON Schema inputs\n       No object JSON Schema in function.parameters: front_desk, menu_agent.\n       fix: Give each agent `function.parameters` as a JSON Schema object, for example `{\"type\":\"object\",\"properties\":{\"request\":{\"type\":\"string\"}},\"required\":[\"request\"]}`.\nPASS NET-08 [must] No server-only executable tools\nPASS NET-09 [must] External peers and MCP servers are allowed by the peer policy\n       - front_desk: https://delivery.example/dispatch\nPASS NET-10 [should] At least two agents (front agent plus a specialist)\nWARN NET-11 [should] Agents are grounded (no demo mode, no invented results)\n       demo_mode or an instruction to invent results was found.\n       fix: Remove `demo_mode` and any instruction to make up realistic answers. Ground answers in site actions or MCP tools.\nWARN NET-12 [should] The front agent knows what to do when another site runs it\n       No rule for being run by another site was found in the front agent's instructions (heuristic).\n       fix: When another site loads your network, your website_* tools are absent. Add a rule telling the front agent to describe what the site offers and point to its page instead of reporting a missing integration.\nWARN NET-13 [should] The network names a model hint\n       No llm_config.model_name.\n       fix: Set `llm_config.model_name` so callers without a model preference have a tested default.\nINFO NET-14 [may] Private context (sly_data) fields are explicitly allowed\n       No allow rules: no private context passes between networks (safe default).\nWARN LNK-01 [should] links.json is published and readable by other origins\n       links.json: HTTP 404.\n       fix: Publish links.json next to the manifest, for example `{\"version\": 1, \"networks\": {\"<network>\": {}}}`, with `Access-Control-Allow-Origin: *`.\nSKIP LNK-02 [should] links.json bindings point to valid peer-network URLs\n       No links.json to check.\nFAIL SEC-01 [must] No credentials in published artifacts\n       1 credential-like value(s) found.\n       - OpenAI-style key in https://whhhh1500.github.io/agentlint-demo/fixtures/broken_peer/agent-manifest.json: sk-d\u2026 (31 chars)\n       fix: Remove the key from the manifest, network and links files, rotate it at the provider, and let visitors bring their own key (BYOK) or use a server-side router.\nSKIP BRG-01 [should] The action bridge page loads for callers\n       The manifest declares no site actions.\nINFO DSC-01 [may] Optional .well-known discovery metadata\n       No .well-known/nsdeploy.json (optional).\n       fix: Optionally publish `.well-known/nsdeploy.json` so crawlers and registries can find your networks.\n",
+  "head": "Does not conform yet \u00b7 score 68/100 \u00b7 14 pass, 4 fail, 6 warn, 2 skipped",
+  "strict_exit": 1
+ },
+ "widget": {
+  "exit": 1,
+  "text": "AgentLint \u00b7 https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget\nDoes not conform yet \u00b7 score 80/100 \u00b7 19 pass, 2 fail, 4 warn, 1 skipped\n\nPASS URL-01 [must] Network URL names one network over HTTPS\nPASS MAN-01 [must] agent-manifest.json is published at the site base\nFAIL MAN-02 [must] Other origins can read agent-manifest.json (CORS)\n       agent-manifest.json sends no Access-Control-Allow-Origin for https://agentlint-caller.example; browsers on other sites cannot read it.\n       fix: Send `Access-Control-Allow-Origin: *` on agent-manifest.json. On Netlify or Cloudflare Pages use a _headers file; on GitHub Pages the header is already sent; on Apache use `Header set Access-Control-Allow-Origin \"*\"` for the file.\nPASS MAN-03 [must] agent-manifest.json is valid JSON\nPASS MAN-04 [must] Each manifest network has name, front_man and hocon\nPASS MAN-05 [must] The requested network name matches a manifest entry exactly\nPASS MAN-06 [must] The manifest publishes LLM router metadata\nPASS MAN-07 [must] The manifest publishes a peer policy\nWARN MAN-08 [should] Peer policy is closed with explicit allowed peers\n       Mode is \"open\".\n       fix: Use `peer_policy.mode: \"closed\"` and list each partner and MCP origin in `allowed_peers`, so a model cannot steer the runtime to arbitrary sites.\nPASS NET-01 [must] The network definition is published\nFAIL NET-02 [must] Other origins can read the network definition (CORS)\n       the network definition sends no Access-Control-Allow-Origin for https://agentlint-caller.example; browsers on other sites cannot read it.\n       fix: Send `Access-Control-Allow-Origin: *` on the network definition file, exactly as on the manifest.\nPASS NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON\nPASS NET-04 [must] The network passes the reference runtime's validator\nPASS NET-05 [must] The manifest front_man is the network's front agent\nWARN NET-06 [must] Every agent has a function description and a tools list\n       Descriptions and instructions present. No tools list on: initiative_guide, challenge_guide, participation_guide (add \"tools\": [] to be explicit).\nPASS NET-07 [should] Callable agents expose JSON Schema inputs\nPASS NET-08 [must] No server-only executable tools\nPASS NET-09 [must] External peers and MCP servers are allowed by the peer policy\nPASS NET-10 [should] At least two agents (front agent plus a specialist)\nPASS NET-11 [should] Agents are grounded (no demo mode, no invented results)\nWARN NET-12 [should] The front agent knows what to do when another site runs it\n       No rule for being run by another site was found in the front agent's instructions (heuristic).\n       fix: When another site loads your network, your website_* tools are absent. Add a rule telling the front agent to describe what the site offers and point to its page instead of reporting a missing integration.\nPASS NET-13 [should] The network names a model hint\nINFO NET-14 [may] Private context (sly_data) fields are explicitly allowed\n       No allow rules: no private context passes between networks (safe default).\nWARN LNK-01 [should] links.json is published and readable by other origins\n       links.json loads but other origins cannot read it, so callers ignore it.\n       fix: Publish links.json next to the manifest, for example `{\"version\": 1, \"networks\": {\"<network>\": {}}}`, with `Access-Control-Allow-Origin: *`.\nPASS LNK-02 [should] links.json bindings point to valid peer-network URLs\nPASS SEC-01 [must] No credentials in published artifacts\nSKIP BRG-01 [should] The action bridge page loads for callers\n       The manifest declares no site actions.\nINFO DSC-01 [may] Optional .well-known discovery metadata\n       No .well-known/nsdeploy.json (optional).\n       fix: Optionally publish `.well-known/nsdeploy.json` so crawlers and registries can find your networks.\n",
+  "head": "Does not conform yet \u00b7 score 80/100 \u00b7 19 pass, 2 fail, 4 warn, 1 skipped"
+ },
+ "issue": {
+  "state": "open",
+  "created": "2026-11-19",
+  "title": "The challenge site's agent network sends no CORS header, so other sites cannot load it",
+  "comments": 0
+ },
+ "browser": {
+  "self": {
+   "summary": "Conforms to MVP Profile 0.2: 25 passed, 0 failed, 0 warnings.",
+   "score": "100"
+  },
+  "broken": {
+   "summary": "Does not conform yet: 12 passed, 4 failed, 6 warnings.",
+   "score": "64"
+  },
+  "widget": {
+   "summary": "Does not conform yet: 0 passed, 1 failed, 0 warnings.",
+   "score": "0"
+  },
+  "pageerrors": []
+ },
+ "ncheck": 28,
+ "survey": {
+  "n": 29,
+  "must_fail": [
+   [
+    "The Open Agentic Web Challenge",
+    [
+     "MAN-02",
+     "NET-02"
+    ]
+   ],
+   [
+    "Deadline Desk",
+    [
+     "MAN-01",
+     "MAN-02"
+    ]
+   ],
+   [
+    "Spare Hours",
+    [
+     "MAN-01",
+     "MAN-02"
+    ]
+   ],
+   [
+    "AegisWeave",
+    [
+     "NET-04"
+    ]
+   ]
+  ],
+  "fail_ids": {
+   "MAN-02": 3,
+   "NET-02": 1,
+   "MAN-01": 2,
+   "NET-04": 1
+  },
+  "issue_any": 20,
+  "unreadable": 3,
+  "checked_at": "2026-11-30T14:31:17.517Z"
+ }
+}

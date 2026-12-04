@@ -7,6 +7,19 @@ function hostOf(url) {
   try { return new URL(url).host; } catch { return url || "?"; }
 }
 
+// Parse Otari's 421 misdirected-request body and return the key's regional base URL,
+// keeping the original path (e.g. /api/v1). Only same-family *.otari.ai hosts are accepted.
+export function regionalBaseUrl(baseUrl, bodyText) {
+  const m = /belongs to ([a-z0-9.-]+\.otari\.ai)/i.exec(String(bodyText || ""));
+  if (!m) return null;
+  try {
+    const u = new URL(baseUrl);
+    if (!/(^|\.)otari\.ai$/i.test(u.host) || u.host === m[1].toLowerCase()) return null;
+    u.host = m[1].toLowerCase();
+    return u.toString().replace(/\/$/, "");
+  } catch { return null; }
+}
+
 export function isMockResponse(configuredMock, routeKind, model) {
   return !!configuredMock || routeKind === "mock" || /neuro-san-mock/.test(model || "");
 }
@@ -119,12 +132,27 @@ export class LlmClient {
       if (hostOf(this.baseUrl) === "api.anthropic.com") {
         headers["anthropic-dangerous-direct-browser-access"] = "true";
       }
-      const resp = await fetch(`${this.baseUrl}/chat/completions`, {
+      let resp = await fetch(`${this.baseUrl}/chat/completions`, {
         method: "POST",
         headers,
         body: JSON.stringify(body),
         signal,
       });
+      if (resp.status === 421) {
+        // Hosted Otari keys are region-bound: a key from eu.api.otari.ai sent to
+        // api.otari.ai gets 421 "This API key belongs to <host>". Retry once there.
+        const txt = await resp.text().catch(() => "");
+        const regional = regionalBaseUrl(this.baseUrl, txt);
+        if (!regional) throw new Error(`LLM HTTP 421: ${txt.slice(0, 300)}`);
+        this.baseUrl = regional;
+        this.trace?.update(span, { redirectedTo: regional });
+        resp = await fetch(`${this.baseUrl}/chat/completions`, {
+          method: "POST",
+          headers,
+          body: JSON.stringify(body),
+          signal,
+        });
+      }
       if (!resp.ok) {
         const txt = await resp.text().catch(() => "");
         throw new Error(`LLM HTTP ${resp.status}: ${txt.slice(0, 300)}`);

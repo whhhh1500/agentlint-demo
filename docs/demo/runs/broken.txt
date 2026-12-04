@@ -1,0 +1,58 @@
+AgentLint · https://whhhh1500.github.io/agentlint-demo/fixtures/broken_peer/broken_bakery
+Does not conform yet · score 68/100 · 14 pass, 4 fail, 6 warn, 2 skipped
+
+PASS URL-01 [must] Network URL names one network over HTTPS
+PASS MAN-01 [must] agent-manifest.json is published at the site base
+PASS MAN-02 [must] Other origins can read agent-manifest.json (CORS)
+PASS MAN-03 [must] agent-manifest.json is valid JSON
+PASS MAN-04 [must] Each manifest network has name, front_man and hocon
+PASS MAN-05 [must] The requested network name matches a manifest entry exactly
+PASS MAN-06 [must] The manifest publishes LLM router metadata
+PASS MAN-07 [must] The manifest publishes a peer policy
+WARN MAN-08 [should] Peer policy is closed with explicit allowed peers
+       Mode is "open".
+       fix: Use `peer_policy.mode: "closed"` and list each partner and MCP origin in `allowed_peers`, so a model cannot steer the runtime to arbitrary sites.
+PASS NET-01 [must] The network definition is published
+PASS NET-02 [must] Other origins can read the network definition (CORS)
+FAIL NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON
+       Contains an include directive. It only parses after removing them (HOCON parse error at line 2:9: expected ':' or '=' after key 'include'); the remaining checks use that version.
+       fix: Publish the fully resolved JSON form (for example <network>.network.json). Remove `include` directives and `${...}` substitutions before publishing.
+PASS NET-04 [must] The network passes the reference runtime's validator
+FAIL NET-05 [must] The manifest front_man is the network's front agent
+       Manifest says "bakery_bot", but the network's front agent is "front_desk".
+       fix: Set `front_man` in the manifest to the agent that no other agent calls (the network's entry point).
+FAIL NET-06 [must] Every agent has a function description and a tools list
+       No function.description: menu_agent.
+       fix: Give each agent `function.description` and `tools` (an empty list is fine). LLM agents also need `instructions`.
+WARN NET-07 [should] Callable agents expose JSON Schema inputs
+       No object JSON Schema in function.parameters: front_desk, menu_agent.
+       fix: Give each agent `function.parameters` as a JSON Schema object, for example `{"type":"object","properties":{"request":{"type":"string"}},"required":["request"]}`.
+PASS NET-08 [must] No server-only executable tools
+PASS NET-09 [must] External peers and MCP servers are allowed by the peer policy
+       - front_desk: https://delivery.example/dispatch
+PASS NET-10 [should] At least two agents (front agent plus a specialist)
+WARN NET-11 [should] Agents are grounded (no demo mode, no invented results)
+       demo_mode or an instruction to invent results was found.
+       fix: Remove `demo_mode` and any instruction to make up realistic answers. Ground answers in site actions or MCP tools.
+WARN NET-12 [should] The front agent knows what to do when another site runs it
+       No rule for being run by another site was found in the front agent's instructions (heuristic).
+       fix: When another site loads your network, your website_* tools are absent. Add a rule telling the front agent to describe what the site offers and point to its page instead of reporting a missing integration.
+WARN NET-13 [should] The network names a model hint
+       No llm_config.model_name.
+       fix: Set `llm_config.model_name` so callers without a model preference have a tested default.
+INFO NET-14 [may] Private context (sly_data) fields are explicitly allowed
+       No allow rules: no private context passes between networks (safe default).
+WARN LNK-01 [should] links.json is published and readable by other origins
+       links.json: HTTP 404.
+       fix: Publish links.json next to the manifest, for example `{"version": 1, "networks": {"<network>": {}}}`, with `Access-Control-Allow-Origin: *`.
+SKIP LNK-02 [should] links.json bindings point to valid peer-network URLs
+       No links.json to check.
+FAIL SEC-01 [must] No credentials in published artifacts
+       1 credential-like value(s) found.
+       - OpenAI-style key in https://whhhh1500.github.io/agentlint-demo/fixtures/broken_peer/agent-manifest.json: sk-d… (31 chars)
+       fix: Remove the key from the manifest, network and links files, rotate it at the provider, and let visitors bring their own key (BYOK) or use a server-side router.
+SKIP BRG-01 [should] The action bridge page loads for callers
+       The manifest declares no site actions.
+INFO DSC-01 [may] Optional .well-known discovery metadata
+       No .well-known/nsdeploy.json (optional).
+       fix: Optionally publish `.well-known/nsdeploy.json` so crawlers and registries can find your networks.

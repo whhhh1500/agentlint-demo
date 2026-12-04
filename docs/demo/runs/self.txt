@@ -1,0 +1,32 @@
+AgentLint · https://whhhh1500.github.io/agentlint-demo/agentlint
+Conforms to MVP Profile 0.2 · score 100/100 · 27 pass, 0 fail, 0 warn, 0 skipped
+
+PASS URL-01 [must] Network URL names one network over HTTPS
+PASS MAN-01 [must] agent-manifest.json is published at the site base
+PASS MAN-02 [must] Other origins can read agent-manifest.json (CORS)
+PASS MAN-03 [must] agent-manifest.json is valid JSON
+PASS MAN-04 [must] Each manifest network has name, front_man and hocon
+PASS MAN-05 [must] The requested network name matches a manifest entry exactly
+PASS MAN-06 [must] The manifest publishes LLM router metadata
+PASS MAN-07 [must] The manifest publishes a peer policy
+PASS MAN-08 [should] Peer policy is closed with explicit allowed peers
+PASS NET-01 [must] The network definition is published
+PASS NET-02 [must] Other origins can read the network definition (CORS)
+PASS NET-03 [must] The network definition parses as resolved, data-only HOCON/JSON
+PASS NET-04 [must] The network passes the reference runtime's validator
+PASS NET-05 [must] The manifest front_man is the network's front agent
+PASS NET-06 [must] Every agent has a function description and a tools list
+PASS NET-07 [should] Callable agents expose JSON Schema inputs
+PASS NET-08 [must] No server-only executable tools
+PASS NET-09 [must] External peers and MCP servers are allowed by the peer policy
+PASS NET-10 [should] At least two agents (front agent plus a specialist)
+PASS NET-11 [should] Agents are grounded (no demo mode, no invented results)
+PASS NET-12 [should] The front agent knows what to do when another site runs it
+PASS NET-13 [should] The network names a model hint
+INFO NET-14 [may] Private context (sly_data) fields are explicitly allowed
+       No allow rules: no private context passes between networks (safe default).
+PASS LNK-01 [should] links.json is published and readable by other origins
+PASS LNK-02 [should] links.json bindings point to valid peer-network URLs
+PASS SEC-01 [must] No credentials in published artifacts
+PASS BRG-01 [should] The action bridge page loads for callers
+PASS DSC-01 [may] Optional .well-known discovery metadata

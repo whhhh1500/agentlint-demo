@@ -1,0 +1,15 @@
+{
+ "self": {
+  "summary": "Conforms to MVP Profile 0.2: 25 passed, 0 failed, 0 warnings.",
+  "score": "100"
+ },
+ "broken": {
+  "summary": "Does not conform yet: 12 passed, 4 failed, 6 warnings.",
+  "score": "64"
+ },
+ "widget": {
+  "summary": "Does not conform yet: 0 passed, 1 failed, 0 warnings.",
+  "score": "0"
+ },
+ "pageerrors": []
+}
