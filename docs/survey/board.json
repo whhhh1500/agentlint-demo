@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 13:27 UTC",
+ "generated": "2026-12-13 13:29 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
   "listed": 120,
@@ -8,7 +8,7 @@
   "clean": 32
  },
  "previous": {
-  "generated": "2026-12-13 12:24 UTC",
+  "generated": "2026-12-13 13:27 UTC",
   "listed": 120,
   "ok": 120,
   "must_fail": 12,
