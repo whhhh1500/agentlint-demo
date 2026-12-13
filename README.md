@@ -11,8 +11,8 @@ text behind it and the exact fix.
 failures are invisible from your own origin: a missing `Access-Control-Allow-Origin`
 header, a `front_man` that does not match, an `include` left in the HOCON, a key pasted
 into the manifest. AgentLint loads a network exactly as a calling browser does and tells
-you. (At the time of writing, even the challenge's own listed widget cannot be read
-cross-origin because it sends no CORS header; AgentLint catches that in one click.)
+you. (On 6 Dec 2026, even the challenge's own listed widget could not be read
+cross-origin because it sent no CORS header; AgentLint caught that in one click. It has since been fixed.)
 
 ## What it does
 
@@ -41,13 +41,25 @@ cross-origin because it sends no CORS header; AgentLint catches that in one clic
 - **AgentLint is itself conformant** and callable: `agent-manifest.json`,
   `agentlint.network.json`, `links.json`, `.well-known/nsdeploy*.json`, `bridge/`.
 
+## GitHub Action
+
+`action.yml` runs the same checker in CI: the job fails on any MUST failure (or any warning with `strict: "true"`), the Markdown report goes to the job summary, and the JSON report path is the `report` output. Copy [docs/ci-example.yml](docs/ci-example.yml) to `.github/workflows/agentlint.yml` and set `url`. A weekly schedule catches hosting regressions such as a lost CORS header.
+
+## Survey of the listed sites
+
+[docs/SURVEY.md](docs/SURVEY.md): every network in the challenge's `agentic_websites.md` (120 on 13 Dec 2026, up from 83 on 6 Dec), checked with the CLI. 12 fail a MUST check; 32 are fully clean. Rerun: `python3 scripts/survey.py`.
+
+## Conformance board
+
+The live site shows the survey as a **conformance board** (`#board`): totals, the change since the previous snapshot, the most common findings, and a filterable, searchable table. Each row has a **Check now** button that runs a live check of that site from the visitor's browser. Loading the board reads only `docs/survey/board.json` on this site and contacts no listed site. `scripts/survey.py` rewrites the snapshot.
+
 ## Run it locally
 
 Node.js 22+. No dependencies.
 
 ```sh
 node scripts/serve_site.mjs . --port 8090      # http://127.0.0.1:8090/
-npm test                                       # 26 tests: checker + site actions + dialog + agents (scripted model)
+npm test                                       # 35 tests: checker + site actions + dialog + agents (scripted model)
 sh scripts/smoke.sh                            # serves site + 2 demo peers on 3 origins and lints them
 ```
 
@@ -66,6 +78,7 @@ OpenRouter also work). The key stays in this browser and is sent only to that ro
 ```text
 index.html, styles.css, app.js     page + checker UI (App.page is shared by the UI and the agent tools)
 lint/core.mjs                      the checker (browser + Node)
+lint/board.mjs, board.js           conformance board data helpers and page rendering
 lint/rules.mjs                     check catalog: level, spec section, fix
 lint/report.mjs                    Markdown / text / badge / compact (agent) output
 cli/agentlint.mjs                  CLI

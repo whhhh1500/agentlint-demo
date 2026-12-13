@@ -1,0 +1,1148 @@
+{
+ "generated": "2026-12-13 12:24 UTC",
+ "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
+ "summary": {
+  "listed": 120,
+  "ok": 120,
+  "must_fail": 12,
+  "clean": 32
+ },
+ "previous": {
+  "generated": "2026-12-06 15:29 UTC",
+  "listed": 83,
+  "ok": 83,
+  "must_fail": 7,
+  "clean": 21
+ },
+ "titles": {
+  "BRG-01": "The action bridge page loads for callers",
+  "DSC-01": "Optional .well-known discovery metadata",
+  "LNK-01": "links.json is published and readable by other origins",
+  "LNK-02": "links.json bindings point to valid peer-network URLs",
+  "MAN-01": "agent-manifest.json is published at the site base",
+  "MAN-02": "Other origins can read agent-manifest.json (CORS)",
+  "MAN-03": "agent-manifest.json is valid JSON",
+  "MAN-04": "Each manifest network has name, front_man and hocon",
+  "MAN-05": "The requested network name matches a manifest entry exactly",
+  "MAN-06": "The manifest publishes LLM router metadata",
+  "MAN-07": "The manifest publishes a peer policy",
+  "MAN-08": "Peer policy is closed with explicit allowed peers",
+  "NET-01": "The network definition is published",
+  "NET-02": "Other origins can read the network definition (CORS)",
+  "NET-03": "The network definition parses as resolved, data-only HOCON/JSON",
+  "NET-04": "The network passes the reference runtime's validator",
+  "NET-05": "The manifest front_man is the network's front agent",
+  "NET-06": "Every agent has a function description and a tools list",
+  "NET-07": "Callable agents expose JSON Schema inputs",
+  "NET-08": "No server-only executable tools",
+  "NET-09": "External peers and MCP servers are allowed by the peer policy",
+  "NET-10": "At least two agents (front agent plus a specialist)",
+  "NET-11": "Agents are grounded (no demo mode, no invented results)",
+  "NET-12": "The front agent knows what to do when another site runs it",
+  "NET-13": "The network names a model hint",
+  "NET-14": "Private context (sly_data) fields are explicitly allowed",
+  "SEC-01": "No credentials in published artifacts",
+  "URL-01": "Network URL names one network over HTTPS"
+ },
+ "sites": [
+  {
+   "name": "The Open Agentic Web Challenge",
+   "url": "https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Shutdown Clerk",
+   "url": "https://shutdown-clerk.pages.dev/shutdown_clerk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Plainly (agentic edition)",
+   "url": "https://sainath998.github.io/plainly-agent/plainly_document_helper",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Agent Customs",
+   "url": "https://montbaga.github.io/agent-customs/agent_customs",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Agent Atlas",
+   "url": "https://agent-atlas-phi.vercel.app/agent_atlas",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Three Numbers",
+   "url": "https://ledenti.github.io/trois-nombres/three_numbers",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "NandaSeal Trust Studio",
+   "url": "https://cocvn157.github.io/nanda-seal/nanda_seal_verifier",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Deadline Desk",
+   "url": "https://deadline-desk-agent.vercel.app/deadline_desk",
+   "score": 0,
+   "must_fail": [
+    "MAN-01",
+    "MAN-02"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "Agent Crash Test",
+   "url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "ScopeGate Studio",
+   "url": "https://cocvn157.github.io/scopegate-studio/scopegate_broker",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "MeshWeave Studio",
+   "url": "https://cocvn157.github.io/meshweave-studio/meshweave_composer",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Retrofit",
+   "url": "https://retrofit.thecreativetoken.com/retrofit_guide",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Citation Mirror",
+   "url": "https://citation-mirror.vercel.app/citation_mirror",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Spare Hours",
+   "url": "https://spare-hours-agent.vercel.app/spare_hours",
+   "score": 0,
+   "must_fail": [
+    "MAN-01",
+    "MAN-02"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "BacaJelas",
+   "url": "https://bacajelas-agentic.web.app/bacajelas",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "BRG-01",
+    "LNK-02",
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Overlap",
+   "url": "https://overlap-ana.vercel.app/overlap_pass",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "AegisWeave",
+   "url": "https://pecopeko.github.io/aegisweave/aegisweave_hub",
+   "score": 88,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "BRG-01",
+    "LNK-02",
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "FactGate",
+   "url": "https://factgate.vercel.app/factgate",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Recalled?",
+   "url": "https://chen931222.github.io/recalled/recall_check",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Memory Policy Audit",
+   "url": "https://skybleak333.github.io/memory-policy-audit/agents/policy_audit",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Kasirku — Rumah Arny",
+   "url": "https://kasirku.trade/toko/rumah-arny/shop_assistant",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Brief Desk",
+   "url": "https://agenticsystemcore.com/desk/brief_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Rayo",
+   "url": "https://akshit9162.github.io/rayo/rayo",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Trip Relay",
+   "url": "https://pham-canh.github.io/trip-relay/skyline_air",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "BEZEN Reader",
+   "url": "https://bezen-reader.netlify.app/bezen_reader",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Holovessel 络宇",
+   "url": "https://aphrogenes.com/holovessel/holovessel",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "RungLab Trust Peer",
+   "url": "https://agentic.runglab.dev/runglab_trust_peer",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Bounty Desk",
+   "url": "https://jdz-green.github.io/bounty-desk/bounty_desk",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "OpenRFQ Procurement Desk",
+   "url": "https://lab-buyer.komalvardhan.com/procurement_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "VoiceLoom",
+   "url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "FlightRights Desk",
+   "url": "https://flightrights-desk.bedir-ai.workers.dev/flightrights_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Disruption Ledger",
+   "url": "https://disruption-ledger.bedir-ai.workers.dev/disruption_verifier",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "AgentGuard",
+   "url": "https://ahmed-za55.github.io/agentguard/agentguard",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "RxGuard Commons",
+   "url": "https://ihnpop.github.io/rxguard-commons/rxguard_commons",
+   "score": 93,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "TrustDesk",
+   "url": "https://ghea12.github.io/trustdesk/trustdesk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "AgenticFab",
+   "url": "https://kietvt3195.github.io/agentic-fab/agentic_fab",
+   "score": 87,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "BRG-01",
+    "LNK-01",
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Readout",
+   "url": "https://trial-readout.pages.dev/drug_catalyst_explainer",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Endpoint Primer",
+   "url": "https://endpoint-primer.pages.dev/endpoint_primer",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "VektorZero Labs",
+   "url": "https://labs.ecosy.pro/vektorzero_security",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "SpendLens Desk",
+   "url": "https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Pricing Beacon",
+   "url": "https://pricing-beacon-hub.github.io/pricing_beacon",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Lantern Lane",
+   "url": "https://jottuyhoa2-beep.github.io/night-market-agents/lantern_lane_guide",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "LicenseLedger",
+   "url": "https://kevin9327.github.io/license-ledger/license_ledger",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "LNK-02"
+   ]
+  },
+  {
+   "name": "Speciate",
+   "url": "https://machmoon.github.io/speciate/speciate_lab",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Lingo Bridge",
+   "url": "https://lingo-bridge-271272218381.us-central1.run.app/lingo_bridge",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Gatehouse",
+   "url": "https://zuhairhalawa.github.io/gatehouse/gatehouse",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Second Helping",
+   "url": "https://second-helping-delta.vercel.app/second_helping",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Extension Release Review",
+   "url": "https://extension-release-review.defcronyke.workers.dev/agent/extension_release_review",
+   "score": 87,
+   "must_fail": [],
+   "should_fail": [
+    "BRG-01",
+    "LNK-01",
+    "NET-06",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Harborlight Library of Things",
+   "url": "https://harborlight-2nu.pages.dev/harborlight",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Harborlight Repair Café",
+   "url": "https://repaircafe.pages.dev/repaircafe",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Pinned",
+   "url": "https://kaushik-srinivasan.github.io/pinned/pinned_index",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "NetTriage",
+   "url": "https://nettriage.nettriage.workers.dev/net_triage",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Face Value",
+   "url": "https://namkg-blip.github.io/face-value/face_value_check",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Petri",
+   "url": "https://petri-agents.vercel.app/petri",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Lot Trace Chain — Ridgeline Enclosures",
+   "url": "https://ridgeline-enclosures.pages.dev/ridgeline_trace",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Brightcoat Finishing (Lot Trace Chain)",
+   "url": "https://brightcoat-finishing.pages.dev/brightcoat_lots",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Kestrel Powder Co. (Lot Trace Chain)",
+   "url": "https://kestrel-powder.pages.dev/kestrel_powder",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Northbar Steel (Lot Trace Chain)",
+   "url": "https://northbar-steel.pages.dev/northbar_coils",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Ankommen arrival desk",
+   "url": "https://ankommen-desk.pages.dev/arrival_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Ankommen registration guide",
+   "url": "https://ankommen-registration.pages.dev/registration_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Ankommen health insurance guide",
+   "url": "https://ankommen-insurance.pages.dev/insurance_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Ankommen bank account guide",
+   "url": "https://ankommen-bank.pages.dev/bank_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Ankommen residence permit guide",
+   "url": "https://ankommen-permit.pages.dev/permit_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "GridShift Desk",
+   "url": "https://gridshift-desk-262249810904.us-central1.run.app/gridshift_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CarbonPulse Oracle",
+   "url": "https://carbonpulse-oracle-262249810904.us-central1.run.app/carbon_oracle",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "QuakeShield Desk",
+   "url": "https://ngominhtam1998.github.io/quakeshield-desk/quakeshield_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "TripSteward Concierge",
+   "url": "https://pnrs.is-a.dev/tripsteward/tripsteward_concierge",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CityGlide Autonomous Fleet",
+   "url": "https://pnrs.is-a.dev/rides/cityglide_transfer",
+   "score": 95,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "MetroPass Experiences",
+   "url": "https://pnrs.is-a.dev/experiences/metropass_experiences",
+   "score": 95,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "ArcadeGuild",
+   "url": "https://joyy28879-netizen.github.io/indie-arcade-agentic/arcade_concierge",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CommonTable",
+   "url": "https://commontable.pages.dev/commontable",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "CommonTable official creditors desk",
+   "url": "https://commontable-occ.pages.dev/occ_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CommonTable bondholders desk",
+   "url": "https://commontable-bondholders.pages.dev/bondholders_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CommonTable Ethiopia desk",
+   "url": "https://commontable-ethiopia.pages.dev/ministry_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CommonTable IMF desk",
+   "url": "https://commontable-imf.pages.dev/imf_desk",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Agent Porter",
+   "url": "https://agent-porter-site.vercel.app/agent_porter",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "SVA Open Agentic Web Node",
+   "url": "https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub",
+   "score": 80,
+   "must_fail": [
+    "MAN-06",
+    "NET-04"
+   ],
+   "should_fail": [
+    "BRG-01",
+    "LNK-02",
+    "MAN-08",
+    "NET-07",
+    "NET-12",
+    "NET-13"
+   ]
+  },
+  {
+   "name": "RecallDesk",
+   "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "One Notice",
+   "url": "https://one-notice.sweet-mode-34ca.workers.dev/one_notice",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Knot Verified",
+   "url": "https://connectknot.com/verified/knot_verified",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Resilient Open Web Concierge",
+   "url": "https://knot-verified-concierge.pages.dev/resilient_concierge",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Soi",
+   "url": "https://soi-light-table.pages.dev/soi",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Open Agentic Guard",
+   "url": "https://xgbtxy.github.io/open-agentic-guard/open_agentic_guard",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CiteGuard Desk",
+   "url": "https://citeguard-desk.netlify.app/citeguard_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "VenueLedger",
+   "url": "https://venueledger-desk.netlify.app/venueledger_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Opportunity Compass",
+   "url": "https://opportunity-compass.github.io/opportunity_compass",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Counterparty Check",
+   "url": "https://foxapis.com/agentic/counterparty_check",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Invoice Desk",
+   "url": "https://foxapis.com/agentic-caller/invoice_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "FlightRights Desk",
+   "url": "https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk",
+   "score": 90,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "LNK-02",
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "MailAuth Atlas",
+   "url": "https://xianshishiyitouzhu-blip.github.io/mailauth-atlas/mailauth_atlas",
+   "score": 92,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Little Oven Pizza (Conveyor)",
+   "url": "https://conveyor-pizza.pages.dev/little_oven_pizza",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Conveyor Courier",
+   "url": "https://conveyor-courier.pages.dev/courier_dispatch",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Get My Discovery",
+   "url": "https://agent.28usc1782.com/get_my_discovery",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Estate & Elder Law Attorney Directory",
+   "url": "https://agent.leatherlawoffice.com/estate_attorney_directory",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Lex.NY",
+   "url": "https://lex.banksyai.com/lex_ny_research",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Banksy AI Image Maker",
+   "url": "https://img.banksyai.com/image_maker",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Banksy AI Agent Hub",
+   "url": "https://agents.banksyai.com/agent_hub",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "PantryGuard Desk",
+   "url": "https://taffy92.github.io/pantryguard-desk/pantryguard_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "VeriWeb",
+   "url": "https://m1vj.github.io/agentic-proof-web/veriweb_verification",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "AdditiveAtlas",
+   "url": "https://taffy92.github.io/additive-atlas/additive_atlas",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "The Olan Alum-int Assistant",
+   "url": "https://theolan-agentified.vercel.app/olan_assistant",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Agentify Wizard",
+   "url": "https://agentify-wizard.vercel.app/wizard_assistant",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Reading Desk",
+   "url": "https://changgi.github.io/reading-desk/reading_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "cf-x402-mcp Agentware Hub",
+   "url": "https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh",
+   "score": 97,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "QuorumBus",
+   "url": "https://marsone507-jpg.github.io/quorumbus/quorum_bus",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Rulecard",
+   "url": "https://rulecard-desk.vercel.app/rulecard_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "SolarSense Desk",
+   "url": "https://taffy92.github.io/solarsense-desk/solarsense_desk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "ServiceBridge",
+   "url": "https://servicebridge-zeta.vercel.app/service_broker",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Already Decided",
+   "url": "https://muratbhh222-hub.github.io/already-decided/already_decided",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "KeyCheck",
+   "url": "https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "ColdRelay Desk",
+   "url": "https://coldrelay-desk.pages.dev/coldrelay_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "EuroStudy & Mobility Agentic Navigator",
+   "url": "https://luj704209-coder.github.io/eurostudy-oaw-navigator/eurostudy_navigator",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Dalbit Express",
+   "url": "https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Bandal Market",
+   "url": "https://piaryyoon-ux.github.io/bandal-market/bandal_market",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "DramaDesk",
+   "url": "https://seed949.github.io/dramadesk/dramadesk",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "ShiftRelay",
+   "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
+   "score": 93,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Jeonse Guard · 보증금 지킴이",
+   "url": "https://jeonse-guard.pages.dev/jeonse_guard",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Lease Law Desk",
+   "url": "https://lease-law-desk.pages.dev/korean_lease_law",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Registry Reader",
+   "url": "https://registry-reader.pages.dev/registry_reader",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "OpenWeb Trust & Discovery Hub",
+   "url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  }
+ ]
+}

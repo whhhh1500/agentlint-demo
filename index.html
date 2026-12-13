@@ -8,13 +8,14 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script type="module" src="app.js"></script>
+  <script type="module" src="board.js"></script>
   <script type="module" src="site.js"></script>
 </head>
 <body>
   <header class="top">
     <div class="wrap">
       <p class="brand"><img src="favicon.svg" alt="" width="28" height="28"> AgentLint</p>
-      <nav><a href="#checker">Check a site</a> <a href="#directory">Directory</a> <a href="#assistant">Ask the agent</a> <a href="#cli">CLI &amp; CI</a></nav>
+      <nav><a href="#checker">Check a site</a> <a href="#board">Conformance board</a> <a href="#directory">Directory</a> <a href="#assistant">Ask the agent</a> <a href="#cli">CLI &amp; CI</a></nav>
     </div>
   </header>
   <main class="wrap">
@@ -63,6 +64,30 @@
           <tbody id="checks-body"></tbody>
         </table>
         <p class="hint">MUST failures block Stage One conformance. SHOULD items are warnings. From a browser, a blocked cross-origin read can mean missing CORS headers or an unreachable host; the CLI tells them apart.</p>
+      </div>
+    </section>
+
+    <section id="board" class="card" aria-labelledby="board-heading">
+      <h2 id="board-heading">Conformance board of listed agentic websites</h2>
+      <p>Every network listed in the challenge repository's <a href="https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md" rel="noopener noreferrer">docs/agentic_websites.md</a>, checked with the AgentLint CLI. A MUST failure means the site does not pass Stage One conformance. Opening this board contacts no listed site; press <strong>Check now</strong> on a row to check that site live from your browser.</p>
+      <p id="board-status" role="status">Loading the board…</p>
+      <div id="board-content" hidden>
+        <div id="board-stats" class="board-stats"></div>
+        <p id="board-meta" class="hint"></p>
+        <h3>Most common findings</h3>
+        <ul id="board-findings" class="board-findings"></ul>
+        <div class="board-controls">
+          <div id="board-filters" class="board-filters" role="group" aria-label="Filter sites"></div>
+          <input id="board-search" type="search" placeholder="Search by name or URL" aria-label="Search sites">
+        </div>
+        <div class="board-scroll">
+          <table class="checks board-table">
+            <thead><tr><th>Site</th><th>Status</th><th>Score</th><th>MUST failures</th><th>Other findings</th><th><span class="visually-hidden">Live check</span></th></tr></thead>
+            <tbody id="board-body"></tbody>
+          </table>
+        </div>
+        <p id="board-count" class="hint" role="status"></p>
+        <p class="hint">Full table: <a href="docs/SURVEY.md">docs/SURVEY.md</a>. Refresh: <code>python3 scripts/survey.py</code>.</p>
       </div>
     </section>
 
