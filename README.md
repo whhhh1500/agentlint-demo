@@ -51,7 +51,7 @@ cross-origin because it sent no CORS header; AgentLint caught that in one click.
 
 ## Conformance board
 
-The live site shows the survey as a **conformance board** (`#board`): totals, the change since the previous snapshot, the most common findings, and a filterable, searchable table. Each row has a **Check now** button that runs a live check of that site from the visitor's browser. Loading the board reads only `docs/survey/board.json` on this site and contacts no listed site. `scripts/survey.py` rewrites the snapshot.
+The live site shows the survey as a **conformance board** (`#board`): totals, the change since the previous snapshot, the most common findings, and a filterable, searchable table. Each row has a **Check now** button that runs a live check of that site from the visitor's browser. Loading the board reads only `docs/survey/board.json` on this site and contacts no listed site. `scripts/survey.py` rewrites the snapshot. The demo repository re-runs the survey once a day (`.github/workflows/refresh-board.yml`) and commits the new snapshot. [docs/NET04_REVIEW.md](docs/NET04_REVIEW.md) explains the 7 NET-04 failures.
 
 ## Run it locally
 
@@ -88,7 +88,7 @@ agent-manifest.json, links.json    published agent artifacts; agent-mcp.json, .w
 spec/spec-sections.json            MVP spec split into sections (scripts/build_spec_index.mjs)
 directory.json                     known agentic websites
 fixtures/good_peer, broken_peer    demo peer sites (the broken one's key is fake)
-runtime/                           reference browser runtime, unchanged (Apache-2.0, nsdeploy 53a787c + skill edits)
+runtime/                           reference browser runtime (Apache-2.0) from cognizant-ai-labs/agentic-web 8276d9c (12 Dec 2026), plus the Otari 421 region retry in llm.js
 tests/                             node --test suites
 _headers                           CORS headers for Netlify / Cloudflare Pages (GitHub Pages sends them already)
 ```

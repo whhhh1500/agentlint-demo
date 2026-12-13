@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13 12:24 UTC",
+ "generated": "2026-12-13 13:27 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
   "listed": 120,
@@ -8,11 +8,11 @@
   "clean": 32
  },
  "previous": {
-  "generated": "2026-12-06 15:29 UTC",
-  "listed": 83,
-  "ok": 83,
-  "must_fail": 7,
-  "clean": 21
+  "generated": "2026-12-13 12:24 UTC",
+  "listed": 120,
+  "ok": 120,
+  "must_fail": 12,
+  "clean": 32
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",

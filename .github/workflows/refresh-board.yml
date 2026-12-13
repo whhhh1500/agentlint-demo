@@ -1,0 +1,39 @@
+name: Refresh conformance board
+
+# Re-runs the AgentLint survey of the networks listed in the challenge's
+# agentic_websites.md once a day and commits the new snapshot, so the public
+# board (#board) stays current. Only public GET requests are made.
+on:
+  schedule:
+    - cron: "17 19 * * *"   # 03:17 UTC+8 daily
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-board
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Run survey
+        run: python3 scripts/survey.py --workers 4
+      - name: Commit snapshot if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/SURVEY.md docs/survey/survey.json docs/survey/board.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "Refresh conformance board snapshot"
+            git push
+          fi
