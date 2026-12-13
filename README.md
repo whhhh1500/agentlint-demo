@@ -43,7 +43,7 @@ cross-origin because it sent no CORS header; AgentLint caught that in one click.
 
 ## GitHub Action
 
-`action.yml` runs the same checker in CI: the job fails on any MUST failure (or any warning with `strict: "true"`), the Markdown report goes to the job summary, and the JSON report path is the `report` output. Copy [docs/ci-example.yml](docs/ci-example.yml) to `.github/workflows/agentlint.yml` and set `url`. A weekly schedule catches hosting regressions such as a lost CORS header.
+`action.yml` runs the same checker in CI: the job fails on any MUST failure (or any warning with `strict: "true"`), the Markdown report goes to the job summary, and the JSON report path is the `report` output. On `pull_request` runs it also posts the report as a pull request comment and updates that same comment on later pushes (`comment: "false"` turns this off; the workflow needs `pull-requests: write`). A comment problem is reported as a warning and never changes the check result. The action lives at the root of the public repository [whhhh1500/agentlint-demo](https://github.com/whhhh1500/agentlint-demo), so a workflow uses it as `uses: whhhh1500/agentlint-demo@main`. Copy [docs/ci-example.yml](docs/ci-example.yml) to `.github/workflows/agentlint.yml` and set `url`. A weekly schedule catches hosting regressions such as a lost CORS header.
 
 ## Survey of the listed sites
 
@@ -59,7 +59,7 @@ Node.js 22+. No dependencies.
 
 ```sh
 node scripts/serve_site.mjs . --port 8090      # http://127.0.0.1:8090/
-npm test                                       # 35 tests: checker + site actions + dialog + agents (scripted model)
+npm test                                       # 41 tests: checker + site actions + dialog + agents (scripted model) + board + PR comment
 sh scripts/smoke.sh                            # serves site + 2 demo peers on 3 origins and lints them
 ```
 

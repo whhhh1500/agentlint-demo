@@ -119,7 +119,8 @@ def gather(recapture):
     d["survey"] = survey()
     try:
         iss = json.loads(urllib.request.urlopen(ISSUE_URL, timeout=30).read())
-        d["issue"] = {"state": iss["state"], "created": iss["created_at"][:10], "title": iss["title"], "comments": iss["comments"]}
+        d["issue"] = {"state": iss["state"], "created": iss["created_at"][:10], "title": iss["title"], "comments": iss["comments"],
+                      "closed": (iss.get("closed_at") or "")[:10]}
     except Exception as e:  # network hiccup: keep going without the issue slide text
         d["issue"] = {"state": "unknown", "created": "", "title": str(e), "comments": 0}
     if recapture or not (SHOTS / "browser_results.json").exists():
@@ -138,29 +139,35 @@ def score(head):
 
 # ------------------------------------------------------------------------------------------ narration
 def narration(d):
+    """Narration for the entrant to record. Numbers come from the live runs in d.
+
+    Kept short on purpose: about 270 words, roughly 1:56 at 150 words per minute including
+    the lead and tail of each segment. Update the text here (not only DEMO_SCRIPT.md),
+    because every render rewrites DEMO_SCRIPT.md from this function.
+    """
     s = d["survey"]; b = d["browser"]
     sp, spass, _, _ = score(d["self"]["head"])
     bp, _, bfail, bwarn = score(d["broken"]["head"])
     n_must = len(s["must_fail"])
     return [
-        "Hi, this is AgentLint. It answers one question for builders on the open agentic web: "
-        "can other agents actually call your agentic website?",
-        f"An agentic site is only useful if another site's browser can load it, and most mistakes are invisible from your own origin. "
-        f"Tonight I ran AgentLint on all {s['n']} networks listed in the challenge repository. "
-        f"{n_must} fail a must-level check right now, and {s['issue_any']} of {s['n']} have at least one failure or warning.",
-        f"Even the challenge's own widget. Checked from my site in the browser, it scores {b['widget']['score']} out of 100: "
-        "the manifest sends no CORS header, so no other site can read it. There is an open issue about exactly this.",
-        f"Here is the broken demo site. {b['broken']['score']} out of 100 in the browser. Each row names the check, "
-        "the spec section behind it, and the exact fix: an include left in the HOCON, a front man that does not match, a leaked API key.",
-        f"The same checker runs in Node for CI. On the live site, AgentLint checks itself: {sp} out of 100, {spass} checks pass. "
-        f"The broken demo gets {bp}, with {bfail} must failures and {bwarn} warnings, and exits with code {d['broken']['exit']}, so a pipeline stops.",
-        f"How it works. One checker module, {d['ncheck']} checks, shared by the page and the CLI. It reuses the reference runtime's own HOCON parser "
-        "and validator, so a pass means the runtime will accept the network. AgentLint is itself an agentic website, "
-        "with a two-agent network running in the browser on the visitor's own key.",
-        "Ask AgentLint explains any failure with the spec text and can check another site, but only after you approve the destination. "
-        "Your key stays in your browser and goes only to the model provider you pick.",
-        "To use it, open the site and paste your network URL, or run one command in CI. "
-        "It is open source under Apache 2.0. Thanks for watching.",
+        "Hi, this is AgentLint. Can other agents actually call your agentic website?",
+        f"Most mistakes are invisible from your own origin. I ran AgentLint on all {s['n']} networks listed in the "
+        f"challenge repository. {n_must} fail a must-level check, and {s['issue_any']} of {s['n']} have at least one "
+        "failure or warning. A public board shows the results, refreshed daily.",
+        "On November 30, even the challenge's own widget scored 0 out of 100 from another origin: its manifest sent "
+        f"no CORS header. It has since been fixed and now scores {b['widget']['score']} out of 100.",
+        f"Here is the broken demo site, {b['broken']['score']} out of 100 in the browser. Each row names the check, "
+        "the spec section, and the exact fix: an include left in the HOCON, a front man that does not match, a leaked API key.",
+        f"The same checker runs in Node for CI. AgentLint checks itself: {sp} out of 100, {spass} checks pass. "
+        f"The broken demo gets {bp}, with {bfail} must failures and {bwarn} warnings, and exits with code {d['broken']['exit']}. "
+        "A GitHub Action posts the report on pull requests.",
+        f"One checker module, {d['ncheck']} checks, shared by the page and the CLI. It reuses the reference runtime's own "
+        "parser and validator, so a pass means the runtime will accept the network. AgentLint is itself an agentic website, "
+        "with a two-agent network in the browser.",
+        "Ask AgentLint explains any failure with the spec text and can check another site, but only after you approve "
+        "the destination. Your key stays in your browser.",
+        "To use it, open the site and paste your network URL, or run it in CI. It is open source under Apache 2.0. "
+        "Thanks for watching.",
     ]
 
 
@@ -168,6 +175,7 @@ def write_script(vo):
     rows = "\n".join(f"| {i} | \"{t}\" |" for i, t in enumerate(vo, 1))
     (DEMO / "DEMO_SCRIPT.md").write_text(
         "# AgentLint demo narration (generated by make_video.py from live runs)\n\n"
+        "The text comes from `narration()` in `make_video.py`; edit it there, because each render rewrites this file.\n\n"
         "The challenge requires the entrant to narrate the video personally. Record each row as\n"
         "`seg01.wav` ... `seg08.wav` in one folder and run `NARRATION_DIR=<folder> python3 docs/demo/make_video.py`.\n\n"
         "| # | Narration |\n|---|---|\n" + rows + "\n")
@@ -275,6 +283,23 @@ def seg1(d):
     return [im]
 
 
+def must_groups(s):
+    """Group the MUST failures of a survey by the checks that failed."""
+    groups = collections.OrderedDict()
+    for name, ids in s["must_fail"]:
+        groups.setdefault(", ".join(ids), []).append(name)
+    meaning = {
+        "MAN-01, MAN-02": "no readable agent-manifest.json at the site base",
+        "NET-04": "rejected by the reference runtime's validator",
+        "MAN-06, NET-04": "rejected by the reference runtime's validator (also MAN-06)",
+        "NET-06, NET-08": "agent without description or tools, or a server-only tool",
+    }
+    out = []
+    for ids, names in groups.items():
+        out.append((ids, len(names), meaning.get(ids, ""), names))
+    return out
+
+
 def seg2(d):
     s = d["survey"]
     im, dr = canvas()
@@ -285,22 +310,36 @@ def seg2(d):
            (str(s["issue_any"]), "have ≥1 failure or warning", HL)]
     for i, (num, lab, col) in enumerate(big):
         x = 120 + i * 580
-        dr.text((x, 200), num, font=font(150, bold=True), fill=col)
-        dr.text((x, 390), lab, font=font(32), fill=FG)
-    y = 490
-    dr.text((120, y), "Sites failing a MUST check (Profile 0.2):", font=font(28, bold=True), fill=ACCENT); y += 50
-    for name, ids in s["must_fail"]:
-        dr.text((150, y), f"• {name}: {', '.join(ids)}", font=font(28), fill=FG); y += 44
+        dr.text((x, 190), num, font=font(140, bold=True), fill=col)
+        dr.text((x, 360), lab, font=font(32), fill=FG)
+    y = 450
+    dr.text((120, y), "MUST failures by check (Profile 0.2):", font=font(28, bold=True), fill=ACCENT); y += 52
+    for ids, n, why, names in must_groups(s):
+        dr.text((150, y), f"• {n} × {ids}", font=font(28, bold=True), fill=FG)
+        if why:
+            dr.text((150 + font(28, bold=True).getlength(f"• {n} × {ids}") + 24, y), why, font=font(28), fill=DIM)
+        y += 42
+        # DejaVu has no CJK glyphs: drop a non-Latin suffix such as " · 보증금 지킴이"
+        latin = [re.split(r"\s+·\s+", n)[0] if any(ord(ch) > 0x24F for ch in n) else n for n in names]
+        shown = ", ".join(latin[:6]) + (f" +{len(latin) - 6} more" if len(latin) > 6 else "")
+        dr.text((180, y), shown, font=font(24), fill=DIM); y += 46
     iss = d["issue"]
-    dr.text((120, y + 20), f"Open issue #52 (since {iss['created']}, {iss['state']}): \"{iss['title'][:80]}\"", font=font(24), fill=DIM)
-    return [im]
+    state = iss["state"] + (f", closed {iss['closed']}" if iss.get("closed") else "")
+    if y < 880:
+        dr.text((120, y + 10), f"Issue #52 ({state}): \"{iss['title'][:80]}\"", font=font(24), fill=DIM)
+    frames = [im]
+    if (SHOTS / "board.png").exists():
+        frames.append(shot("board.png", "Public conformance board on the live site (#board), refreshed daily", 2,
+                           crop=(150, 0, 1770, 1080)))
+    return frames
 
 
 def seg3(d):
     w = d["widget"]["text"].splitlines()
     shown = [w[1], ""]
+    want = ("FAIL", "WARN") if not any(l.startswith("FAIL") for l in w) else ("FAIL",)
     for i, l in enumerate(w):
-        if l.startswith("FAIL"):
+        if l.startswith(want):
             shown.append(l)
             j = i + 1
             while j < len(w) and w[j].startswith(" "):
@@ -308,8 +347,10 @@ def seg3(d):
             shown.append("")
     a = shot("check_widget.png", "The challenge's own widget, checked from another origin", 3,
              f"Browser (live site): {d['browser']['widget']['summary']}", crop=(300, 220, 1620, 1020))
+    fixed = not any(l.startswith("FAIL") for l in w)
     t = terminal([("node cli/agentlint.mjs <challenge widget network URL>", shown)], 3,
-                 "Same target from the CLI: it reads the exact CORS headers")
+                 "Same target from the CLI: the widget now conforms, with warnings" if fixed
+                 else "Same target from the CLI: it reads the exact CORS headers")
     return [a, t]
 
 

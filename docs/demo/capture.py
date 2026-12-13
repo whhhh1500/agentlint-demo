@@ -40,6 +40,11 @@ def main():
             pg.get_by_role("link", name=name).first.click()
             pg.wait_for_timeout(1200)
             pg.screenshot(path=str(OUT / f"{key}.png"))
+        pg.goto(SITE + "#board", wait_until="networkidle")
+        pg.wait_for_timeout(2500)
+        pg.locator("#board").scroll_into_view_if_needed()
+        pg.evaluate("window.scrollBy(0, -20)")
+        pg.screenshot(path=str(OUT / "board.png"))
         res["pageerrors"] = errs
         b.close()
     (OUT / "browser_results.json").write_text(json.dumps(res, indent=1))

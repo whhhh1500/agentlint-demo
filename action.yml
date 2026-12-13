@@ -1,0 +1,64 @@
+name: AgentLint
+description: Check an open agentic website against the Worldwide Agentic Web MVP spec (Profile 0.2) from CI.
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  url:
+    description: Network URL (https://site/agents/<network>) or site base URL
+    required: true
+  origin:
+    description: Caller origin to test CORS from
+    required: false
+    default: https://agentlint-caller.example
+  strict:
+    description: Also fail the job on SHOULD-level warnings
+    required: false
+    default: "false"
+  comment:
+    description: >-
+      Post or update the Markdown report as a pull request comment. "auto" comments only on pull_request runs, "true" also warns when the run is not for a pull request, "false" never comments. Needs pull-requests: write.
+    required: false
+    default: auto
+  github-token:
+    description: Token used for the pull request comment
+    required: false
+    default: ${{ github.token }}
+outputs:
+  report:
+    description: Path of the JSON report
+    value: ${{ steps.lint.outputs.report }}
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with:
+        node-version: "22"
+    - id: lint
+      shell: bash
+      env:
+        AL_URL: ${{ inputs.url }}
+        AL_ORIGIN: ${{ inputs.origin }}
+        AL_STRICT: ${{ inputs.strict }}
+      run: |
+        set +e
+        flags=(--origin "$AL_ORIGIN")
+        [ "$AL_STRICT" = "true" ] && flags+=(--strict)
+        node "$GITHUB_ACTION_PATH/cli/agentlint.mjs" "$AL_URL" "${flags[@]}" --json > "$RUNNER_TEMP/agentlint.json"
+        code=$?
+        node "$GITHUB_ACTION_PATH/cli/agentlint.mjs" "$AL_URL" "${flags[@]}" --markdown >> "$GITHUB_STEP_SUMMARY"
+        echo "report=$RUNNER_TEMP/agentlint.json" >> "$GITHUB_OUTPUT"
+        echo "code=$code" >> "$GITHUB_OUTPUT"
+        exit 0
+    - id: comment
+      shell: bash
+      env:
+        AL_COMMENT: ${{ inputs.comment }}
+        GITHUB_TOKEN: ${{ inputs.github-token }}
+      run: |
+        node "$GITHUB_ACTION_PATH/scripts/pr_comment.mjs" "$RUNNER_TEMP/agentlint.json" --mode "$AL_COMMENT" || true
+    - id: result
+      shell: bash
+      env:
+        AL_CODE: ${{ steps.lint.outputs.code }}
+      run: exit "${AL_CODE:-1}"
