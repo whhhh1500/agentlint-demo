@@ -1,0 +1,23 @@
+# Temporary: verify the composite action runs from the public repo whhhh1500/agentlint-demo@main
+name: action-smoke-test
+on:
+  pull_request:
+permissions:
+  contents: read
+  pull-requests: write
+jobs:
+  self:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: whhhh1500/agentlint-demo@main
+        id: ok
+        with:
+          url: https://whhhh1500.github.io/agentlint-demo/agentlint
+      - run: echo "report=${{ steps.ok.outputs.report }}"
+  broken:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: whhhh1500/agentlint-demo@main
+        with:
+          url: https://whhhh1500.github.io/agentlint-demo/fixtures/broken_peer/broken_bakery
