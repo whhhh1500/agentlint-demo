@@ -206,10 +206,13 @@
  {
   "name": "Rayo",
   "url": "https://akshit9162.github.io/rayo/rayo",
-  "score": 98,
-  "must_fail": [],
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
   "should_fail": [
-   "NET-10"
+   "NET-07"
   ]
  },
  {
@@ -1092,9 +1095,110 @@
  {
   "name": "OpenWeb Trust & Discovery Hub",
   "url": "https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub",
-  "score": 98,
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Webin Agentic Intel Hub",
+  "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Trido",
+  "url": "https://trido.vercel.app/trido_classroom",
+  "score": 93,
   "must_fail": [],
   "should_fail": [
+   "NET-06",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Steward",
+  "url": "https://steward-home.pages.dev/steward",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Saffron Table (demo caf\u00e9)",
+  "url": "https://saffron-table-demo-87x.pages.dev/saffron_table",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "RERA Saathi",
+  "url": "https://vipulgote1999.github.io/rera-saathi/rera_saathi",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "MoMo Proof",
+  "url": "https://momo-proof-oaw.vercel.app/momo_proof",
+  "score": 100,
+  "must_fail": [],
+  "should_fail": []
+ },
+ {
+  "name": "Demo Lender (Fictional)",
+  "url": "https://demo-lender-oaw.vercel.app/demo_lender",
+  "score": 100,
+  "must_fail": [],
+  "should_fail": []
+ },
+ {
+  "name": "HydroGrid Open Agentic Desk",
+  "url": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+  "score": 93,
+  "must_fail": [],
+  "should_fail": [
+   "LNK-01",
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "AccordWeb",
+  "url": "https://ayodejierioluwa.github.io/accordweb/accord_guardian",
+  "score": 90,
+  "must_fail": [
+   "NET-04"
+  ],
+  "should_fail": [
+   "BRG-01",
+   "LNK-02",
    "NET-12"
   ]
  }
