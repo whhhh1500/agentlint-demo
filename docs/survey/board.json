@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-14 08:36 UTC",
+ "generated": "2026-12-15 14:41 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 138,
+  "ok": 138,
+  "must_fail": 26,
+  "clean": 34
+ },
+ "previous": {
+  "generated": "2026-12-14 08:36 UTC",
   "listed": 129,
   "ok": 129,
   "must_fail": 19,
   "clean": 34
- },
- "previous": {
-  "generated": "2026-12-13 13:29 UTC",
-  "listed": 120,
-  "ok": 120,
-  "must_fail": 12,
-  "clean": 32
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -1246,6 +1246,105 @@
     "BRG-01",
     "LNK-02",
     "NET-12"
+   ]
+  },
+  {
+   "name": "Prazo Certo",
+   "url": "https://prazo-certo.designmaster.workers.dev/prazo_certo",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Pinjam Aman",
+   "url": "https://pinjam-aman.vercel.app/pinjam_aman",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Cek Izin Pindar",
+   "url": "https://cek-izin-pindar.vercel.app/cek_izin_pindar",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "RightsMesh Desk",
+   "url": "https://rightsmesh-desk.vercel.app/rightsmesh_desk",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "StatuteClock",
+   "url": "https://statuteclock-peer.vercel.app/statute_clock",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
+  },
+  {
+   "name": "Forge Arena",
+   "url": "https://arena.timeprooflabs.com/agentic/forge_arena",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Svitlo Planner",
+   "url": "https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner",
+   "score": 93,
+   "must_fail": [
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Power Corner (demo)",
+   "url": "https://power-corner.mddatatools.com/power_corner",
+   "score": 95,
+   "must_fail": [
+    "NET-08"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "SpecDrift Desk",
+   "url": "https://letschatua-source.github.io/specdrift-desk/specdrift",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
    ]
   }
  ]
