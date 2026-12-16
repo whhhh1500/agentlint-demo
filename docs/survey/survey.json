@@ -25,9 +25,14 @@
  {
   "name": "Agent Customs",
   "url": "https://montbaga.github.io/agent-customs/agent_customs",
-  "score": 100,
-  "must_fail": [],
-  "should_fail": []
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
  },
  {
   "name": "Agent Atlas",
@@ -69,9 +74,13 @@
  {
   "name": "Agent Crash Test",
   "url": "https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test",
-  "score": 98,
-  "must_fail": [],
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
   "should_fail": [
+   "NET-07",
    "NET-12"
   ]
  },
@@ -1165,6 +1174,16 @@
   ]
  },
  {
+  "name": "AgentContract",
+  "url": "https://agentcontract-judge-79059d8.pages.dev/probe",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
   "name": "MoMo Proof",
   "url": "https://momo-proof-oaw.vercel.app/momo_proof",
   "score": 100,
@@ -1290,6 +1309,15 @@
   "should_fail": []
  },
  {
+  "name": "Off-Grid Planner",
+  "url": "https://offgrid.mddatatools.com/offgrid_planner",
+  "score": 95,
+  "must_fail": [
+   "NET-08"
+  ],
+  "should_fail": []
+ },
+ {
   "name": "SpecDrift Desk",
   "url": "https://letschatua-source.github.io/specdrift-desk/specdrift",
   "score": 88,
@@ -1299,6 +1327,316 @@
   ],
   "should_fail": [
    "NET-07"
+  ]
+ },
+ {
+  "name": "Guild Street",
+  "url": "https://guildstreet.site/guild_desk",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Tally House (Guild Street arbiter)",
+  "url": "https://arbiter.guildstreet.site/guild_arbiter",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "AccessRelay",
+  "url": "https://coordinator-peach.vercel.app/accessrelay_planner",
+  "score": 100,
+  "must_fail": [],
+  "should_fail": []
+ },
+ {
+  "name": "Fresh Catch",
+  "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Lotus Family Clinic",
+  "url": "https://d3o16d19ewibyc.cloudfront.net/clinic",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "MAN-08",
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Lotus Pharmacy",
+  "url": "https://djwthd98lrnlp.cloudfront.net/pharmacy",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "MAN-08",
+   "NET-07"
+  ]
+ },
+ {
+  "name": "CareRelay Desk",
+  "url": "https://carerelay-desk.vercel.app/carerelay_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "CareBenefits Oracle",
+  "url": "https://carebenefits-oracle.vercel.app/carebenefits_oracle",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "CareAccess Directory",
+  "url": "https://careaccess-directory.vercel.app/careaccess_directory",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Replication Desk",
+  "url": "https://replication-desk.pages.dev/replication_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Out of How Many?",
+  "url": "https://outofhowmany.pages.dev/trial_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Strategy shelf (demo)",
+  "url": "https://strategy-shelf.pages.dev/strategy_shelf",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Lookbook Open Agentic Portrait Studio",
+  "url": "https://uselookbook.com/open-agentic/lookbook_studio",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "OPC Fleet Studio",
+  "url": "https://fleet.whyiyhw.com/opc_fleet_console",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "OPC Review Desk",
+  "url": "https://review.whyiyhw.com/review_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Wage Floor",
+  "url": "https://wagefloor.delvir.co/wage_floor",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "PAF Desk",
+  "url": "https://pafdesk.delvir.co/paf_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Mandate Desk",
+  "url": "https://jm-03.github.io/mandate-desk/mandate_desk",
+  "score": 60,
+  "must_fail": [
+   "NET-03"
+  ],
+  "should_fail": [
+   "MAN-08"
+  ]
+ },
+ {
+  "name": "AgenticMesh",
+  "url": "https://zoupeng-ai.github.io/agentic-mesh/release_coordinator",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "ContractLens",
+  "url": "https://zoupeng-ai.github.io/contractlens/contractlens",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "FlightRights",
+  "url": "https://zoupeng-ai.github.io/flightrights/flightrights",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Shop Around",
+  "url": "https://shoparound.tororank.com/shop_around",
+  "score": 0,
+  "must_fail": [
+   "MAN-01",
+   "MAN-02"
+  ],
+  "should_fail": []
+ },
+ {
+  "name": "Harbor Goods (Open Stall)",
+  "url": "https://harbor.tororank.com/harbor_goods_agents",
+  "score": 0,
+  "must_fail": [
+   "MAN-01",
+   "MAN-02"
+  ],
+  "should_fail": []
+ },
+ {
+  "name": "RepairLink",
+  "url": "https://repairlink-o1j7.onrender.com/repairlink_network",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "FixWorks",
+  "url": "https://fixworks.onrender.com/fixworks_network",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "PartsLoop",
+  "url": "https://partsloop.onrender.com/partsloop_network",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
   ]
  }
 ]
