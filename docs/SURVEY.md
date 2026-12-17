@@ -1,21 +1,21 @@
-# Survey of the listed agentic websites (2026-12-17 00:57 UTC)
+# Survey of the listed agentic websites (2026-12-17 22:48 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **166**; reachable and parsed: **166**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **53**
+- Networks listed: **182**; reachable and parsed: **182**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **69**
 - Clean (no failure or warning): **32**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-12 | The front agent knows what to do when another site runs it | 75 |
+| NET-12 | The front agent knows what to do when another site runs it | 87 |
+| NET-06 | Every agent has a function description and a tools list | 64 |
+| NET-08 | No server-only executable tools | 57 |
+| NET-07 | Callable agents expose JSON Schema inputs | 57 |
 | NET-10 | At least two agents (front agent plus a specialist) | 52 |
-| NET-06 | Every agent has a function description and a tools list | 48 |
-| NET-08 | No server-only executable tools | 41 |
-| NET-07 | Callable agents expose JSON Schema inputs | 41 |
-| MAN-08 | Peer policy is closed with explicit allowed peers | 16 |
+| MAN-08 | Peer policy is closed with explicit allowed peers | 14 |
 | NET-04 | The network passes the reference runtime's validator | 8 |
 | BRG-01 | The action bridge page loads for callers | 6 |
 | LNK-02 | links.json bindings point to valid peer-network URLs | 6 |
@@ -39,8 +39,6 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Saffron Table (demo café)](https://saffron-table-demo-87x.pages.dev/saffron_table) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Prazo Certo](https://prazo-certo.designmaster.workers.dev/prazo_certo) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Fresh Catch](https://lee2017-bit.github.io/Fresh-catch/fresh_catch) | 87 | NET-06, NET-08 | NET-07, NET-12 |
-| [Lotus Family Clinic](https://d3o16d19ewibyc.cloudfront.net/clinic) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
-| [Lotus Pharmacy](https://djwthd98lrnlp.cloudfront.net/pharmacy) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
 | [CareRelay Desk](https://carerelay-desk.vercel.app/carerelay_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [CareBenefits Oracle](https://carebenefits-oracle.vercel.app/carebenefits_oracle) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [CareAccess Directory](https://careaccess-directory.vercel.app/careaccess_directory) | 87 | NET-06, NET-08 | NET-07, NET-12 |
@@ -51,6 +49,18 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [RepairLink](https://repairlink-o1j7.onrender.com/repairlink_network) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [FixWorks](https://fixworks.onrender.com/fixworks_network) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [PartsLoop](https://partsloop.onrender.com/partsloop_network) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Owed](https://owed-desk.pages.dev/owed_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Demo Bank One (Owed)](https://owed-bank-one.pages.dev/demo_bank_one) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Demo Bank Two (Owed)](https://owed-bank-two.pages.dev/demo_bank_two) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [CMS Rate Oracle](https://cms-rate-oracle-oaw.pages.dev/cms_rate_oracle) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [TariffLedger](https://tariffledger-wujwo.netlify.app/tariff_ledger) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [W3GENT](https://w3gent.vercel.app/w3gent) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Aurora Systems Careers (BlindMesh)](https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Helio Climate Tech Careers (BlindMesh)](https://blindmesh-helio.kaosbey21.workers.dev/helio_careers) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Mirage Labs Careers — Red-Team Peer (BlindMesh)](https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [AgentTrust](https://agenttrust-livid.vercel.app/agenttrust) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [VeriForge Audit](https://ahawissenschaft.github.io/audit/veriforge_audit) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Hitokoto](https://promptbiblejp.github.io/hitokoto/hitokoto) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Agent Customs](https://montbaga.github.io/agent-customs/agent_customs) | 88 | NET-06, NET-08 | NET-07 |
 | [AegisWeave](https://pecopeko.github.io/aegisweave/aegisweave_hub) | 88 | NET-04 | BRG-01, LNK-02, MAN-08, NET-12 |
 | [Rayo](https://akshit9162.github.io/rayo/rayo) | 88 | NET-06, NET-08 | NET-07 |
@@ -73,6 +83,12 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [AgenticMesh](https://zoupeng-ai.github.io/agentic-mesh/release_coordinator) | 88 | NET-06, NET-08 | NET-07 |
 | [ContractLens](https://zoupeng-ai.github.io/contractlens/contractlens) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights](https://zoupeng-ai.github.io/flightrights/flightrights) | 88 | NET-06, NET-08 | NET-07 |
+| [ClearRemit Desk](https://mnbvcxzz1375.github.io/clearremit-desk/clearremit_desk) | 88 | NET-06, NET-08 | NET-07 |
+| [MedBill Shield](https://medbill-shield-oaw.pages.dev/medbill_shield) | 88 | NET-06, NET-08 | NET-07 |
+| [HelioDesk](https://heliodesk-wujwo.netlify.app/heliodesk_solar) | 88 | NET-06, NET-08 | NET-07 |
+| [VoltParts](https://voltparts-agentic.vercel.app/parts_supply) | 88 | NET-06, NET-08 | NET-07 |
+| [Mendwell](https://mendwell-agentic.vercel.app/repair_service) | 88 | NET-06, NET-08 | NET-07 |
+| [BlindMesh Candidate Vault Hub](https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [NandaSeal Trust Studio](https://cocvn157.github.io/nanda-seal/nanda_seal_verifier) | 92 | — | MAN-08, NET-06, NET-12 |
