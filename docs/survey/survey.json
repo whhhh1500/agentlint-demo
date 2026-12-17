@@ -1186,20 +1186,30 @@
  {
   "name": "MoMo Proof",
   "url": "https://momo-proof-oaw.vercel.app/momo_proof",
-  "score": 100,
-  "must_fail": [],
-  "should_fail": []
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
  },
  {
   "name": "Demo Lender (Fictional)",
   "url": "https://demo-lender-oaw.vercel.app/demo_lender",
-  "score": 100,
-  "must_fail": [],
-  "should_fail": []
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
  },
  {
-  "name": "HydroGrid Open Agentic Desk",
-  "url": "https://hydrogrid-agentic-desk.vercel.app/hydrogrid",
+  "name": "FloodVeya Open Agentic Desk",
+  "url": "https://floodveya-agentic-desk.vercel.app/floodveya",
   "score": 93,
   "must_fail": [],
   "should_fail": [
@@ -1536,12 +1546,11 @@
  {
   "name": "Mandate Desk",
   "url": "https://jm-03.github.io/mandate-desk/mandate_desk",
-  "score": 60,
-  "must_fail": [
-   "NET-03"
-  ],
+  "score": 97,
+  "must_fail": [],
   "should_fail": [
-   "MAN-08"
+   "MAN-08",
+   "NET-12"
   ]
  },
  {

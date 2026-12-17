@@ -1,20 +1,20 @@
-# Survey of the listed agentic websites (2026-12-16 08:56 UTC)
+# Survey of the listed agentic websites (2026-12-17 00:57 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
 - Networks listed: **166**; reachable and parsed: **166**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **52**
-- Clean (no failure or warning): **34**
+- Fail at least one MUST check (not Stage One conformant): **53**
+- Clean (no failure or warning): **32**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-12 | The front agent knows what to do when another site runs it | 74 |
+| NET-12 | The front agent knows what to do when another site runs it | 75 |
 | NET-10 | At least two agents (front agent plus a specialist) | 52 |
-| NET-06 | Every agent has a function description and a tools list | 46 |
-| NET-08 | No server-only executable tools | 39 |
-| NET-07 | Callable agents expose JSON Schema inputs | 39 |
+| NET-06 | Every agent has a function description and a tools list | 48 |
+| NET-08 | No server-only executable tools | 41 |
+| NET-07 | Callable agents expose JSON Schema inputs | 41 |
 | MAN-08 | Peer policy is closed with explicit allowed peers | 16 |
 | NET-04 | The network passes the reference runtime's validator | 8 |
 | BRG-01 | The action bridge page loads for callers | 6 |
@@ -31,7 +31,6 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Spare Hours](https://spare-hours-agent.vercel.app/spare_hours) | 0 | MAN-01, MAN-02 | — |
 | [Shop Around](https://shoparound.tororank.com/shop_around) | 0 | MAN-01, MAN-02 | — |
 | [Harbor Goods (Open Stall)](https://harbor.tororank.com/harbor_goods_agents) | 0 | MAN-01, MAN-02 | — |
-| [Mandate Desk](https://jm-03.github.io/mandate-desk/mandate_desk) | 60 | NET-03 | MAN-08 |
 | [SVA Open Agentic Web Node](https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub) | 80 | MAN-06, NET-04 | BRG-01, LNK-02, MAN-08, NET-07, NET-12, NET-13 |
 | [Agent Crash Test](https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [AgenticFab](https://kietvt3195.github.io/agentic-fab/agentic_fab) | 87 | NET-04 | BRG-01, LNK-01, MAN-08, NET-12 |
@@ -61,6 +60,8 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Webin Agentic Intel Hub](https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub) | 88 | NET-06, NET-08 | NET-07 |
 | [Steward](https://steward-home.pages.dev/steward) | 88 | NET-06, NET-08 | NET-07 |
 | [RERA Saathi](https://vipulgote1999.github.io/rera-saathi/rera_saathi) | 88 | NET-06, NET-08 | NET-07 |
+| [MoMo Proof](https://momo-proof-oaw.vercel.app/momo_proof) | 88 | NET-06, NET-08 | NET-07 |
+| [Demo Lender (Fictional)](https://demo-lender-oaw.vercel.app/demo_lender) | 88 | NET-06, NET-08 | NET-07 |
 | [Pinjam Aman](https://pinjam-aman.vercel.app/pinjam_aman) | 88 | NET-06, NET-08 | NET-07 |
 | [Cek Izin Pindar](https://cek-izin-pindar.vercel.app/cek_izin_pindar) | 88 | NET-06, NET-08 | NET-07 |
 | [Forge Arena](https://arena.timeprooflabs.com/agentic/forge_arena) | 88 | NET-06, NET-08 | NET-07 |
@@ -87,7 +88,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Conveyor Courier](https://conveyor-courier.pages.dev/courier_dispatch) | 93 | — | NET-06, NET-10 |
 | [ShiftRelay](https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover) | 93 | NET-04 | NET-12 |
 | [Trido](https://trido.vercel.app/trido_classroom) | 93 | — | NET-06, NET-12 |
-| [HydroGrid Open Agentic Desk](https://hydrogrid-agentic-desk.vercel.app/hydrogrid) | 93 | — | LNK-01, NET-10, NET-12 |
+| [FloodVeya Open Agentic Desk](https://floodveya-agentic-desk.vercel.app/floodveya) | 93 | — | LNK-01, NET-10, NET-12 |
 | [Svitlo Planner](https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner) | 93 | NET-08 | NET-12 |
 | [CityGlide Autonomous Fleet](https://pnrs.is-a.dev/rides/cityglide_transfer) | 95 | — | MAN-08, NET-10, NET-12 |
 | [MetroPass Experiences](https://pnrs.is-a.dev/experiences/metropass_experiences) | 95 | — | MAN-08, NET-10, NET-12 |
@@ -114,6 +115,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [cf-x402-mcp Agentware Hub](https://cf-x402-mcp.yan8925298.workers.dev/cf_x402_agentware_mesh) | 97 | — | MAN-08, NET-12 |
 | [AgentContract](https://agentcontract-judge-79059d8.pages.dev/probe) | 97 | — | NET-10, NET-12 |
 | [Tally House (Guild Street arbiter)](https://arbiter.guildstreet.site/guild_arbiter) | 97 | — | NET-10, NET-12 |
+| [Mandate Desk](https://jm-03.github.io/mandate-desk/mandate_desk) | 97 | — | MAN-08, NET-12 |
 | [The Open Agentic Web Challenge](https://worldwideagenticweb.org/wp-content/plugins/wwaw-agent-widget/assets/worldwide_agentic_web_widget/v1.0.9/worldwide_agentic_web_widget) | 98 | — | NET-12 |
 | [Agent Atlas](https://agent-atlas-phi.vercel.app/agent_atlas) | 98 | — | NET-10 |
 | [Citation Mirror](https://citation-mirror.vercel.app/citation_mirror) | 98 | — | NET-12 |
@@ -190,6 +192,4 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [KeyCheck](https://aidless.github.io/open-agentic-web-keycheck/keycheck_rentals) | 100 | — | — |
 | [Dalbit Express](https://piaryyoon-ux.github.io/dalbit-express/dalbit_dispatch) | 100 | — | — |
 | [DramaDesk](https://seed949.github.io/dramadesk/dramadesk) | 100 | — | — |
-| [MoMo Proof](https://momo-proof-oaw.vercel.app/momo_proof) | 100 | — | — |
-| [Demo Lender (Fictional)](https://demo-lender-oaw.vercel.app/demo_lender) | 100 | — | — |
 | [AccessRelay](https://coordinator-peach.vercel.app/accessrelay_planner) | 100 | — | — |
