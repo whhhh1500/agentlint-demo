@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-17 22:48 UTC",
+ "generated": "2026-12-18 22:46 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
-  "listed": 182,
-  "ok": 182,
-  "must_fail": 69,
+  "listed": 187,
+  "ok": 187,
+  "must_fail": 74,
   "clean": 32
  },
  "previous": {
-  "generated": "2026-12-17 00:57 UTC",
-  "listed": 166,
-  "ok": 166,
-  "must_fail": 53,
+  "generated": "2026-12-17 22:48 UTC",
+  "listed": 182,
+  "ok": 182,
+  "must_fail": 69,
   "clean": 32
  },
  "titles": {
@@ -280,10 +280,15 @@
   {
    "name": "BEZEN Reader",
    "url": "https://bezen-reader.netlify.app/bezen_reader",
-   "score": 97,
-   "must_fail": [],
+   "score": 83,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
    "should_fail": [
+    "BRG-01",
     "MAN-08",
+    "NET-07",
     "NET-12"
    ]
   },
@@ -1104,10 +1109,9 @@
    "name": "ShiftRelay",
    "url": "https://mohamed-oda245.github.io/shiftrelay/shiftrelay_handover",
    "score": 93,
-   "must_fail": [
-    "NET-04"
-   ],
+   "must_fail": [],
    "should_fail": [
+    "NET-06",
     "NET-12"
    ]
   },
@@ -1612,22 +1616,28 @@
   {
    "name": "Shop Around",
    "url": "https://shoparound.tororank.com/shop_around",
-   "score": 0,
+   "score": 85,
    "must_fail": [
-    "MAN-01",
-    "MAN-02"
+    "NET-06",
+    "NET-08"
    ],
-   "should_fail": []
+   "should_fail": [
+    "BRG-01",
+    "NET-07",
+    "NET-12"
+   ]
   },
   {
    "name": "Harbor Goods (Open Stall)",
    "url": "https://harbor.tororank.com/harbor_goods_agents",
-   "score": 0,
+   "score": 88,
    "must_fail": [
-    "MAN-01",
-    "MAN-02"
+    "NET-06",
+    "NET-08"
    ],
-   "should_fail": []
+   "should_fail": [
+    "NET-07"
+   ]
   },
   {
    "name": "RepairLink",
@@ -1747,12 +1757,13 @@
   {
    "name": "HelioDesk",
    "url": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
-   "score": 88,
+   "score": 87,
    "must_fail": [
     "NET-06",
     "NET-08"
    ],
    "should_fail": [
+    "BRG-01",
     "NET-07"
    ]
   },
@@ -1895,6 +1906,64 @@
     "NET-07",
     "NET-12"
    ]
+  },
+  {
+   "name": "Memory Court",
+   "url": "https://aaaa255.github.io/memory-court/memory_court",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Siwa AI",
+   "url": "https://siwa-efcs-passport.pages.dev/siwa_ai",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Upstream",
+   "url": "https://brandosabatini.github.io/upstream-agent/upstream_status",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ShambaLink",
+   "url": "https://shambalink.codewitheugene.top/shambalink",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "SciLab 12",
+   "url": "https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12",
+   "score": 15,
+   "must_fail": [
+    "MAN-03"
+   ],
+   "should_fail": []
   }
  ]
 }
