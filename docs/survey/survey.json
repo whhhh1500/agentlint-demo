@@ -706,10 +706,13 @@
  {
   "name": "Agent Porter",
   "url": "https://agent-porter-site.vercel.app/agent_porter",
-  "score": 97,
-  "must_fail": [],
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
   "should_fail": [
-   "NET-10",
+   "NET-07",
    "NET-12"
   ]
  },
@@ -1711,13 +1714,12 @@
  {
   "name": "HelioDesk",
   "url": "https://heliodesk-wujwo.netlify.app/heliodesk_solar",
-  "score": 87,
+  "score": 88,
   "must_fail": [
    "NET-06",
    "NET-08"
   ],
   "should_fail": [
-   "BRG-01",
    "NET-07"
   ]
  },
@@ -1838,15 +1840,11 @@
  {
   "name": "VeriForge Audit",
   "url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
-  "score": 87,
+  "score": 57,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "NET-01"
   ],
-  "should_fail": [
-   "NET-07",
-   "NET-12"
-  ]
+  "should_fail": []
  },
  {
   "name": "Hitokoto",
@@ -1918,5 +1916,186 @@
    "MAN-03"
   ],
   "should_fail": []
+ },
+ {
+  "name": "SokoRelay Procurement Desk",
+  "url": "https://sokorelay.pages.dev/soko_buyer",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Mzigo Price Oracle",
+  "url": "https://mzigo-oracle.pages.dev/mzigo_oracle",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Rift Valley Grain & Livestock Co-op",
+  "url": "https://rift-coop.pages.dev/rift_coop",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Coastal & ASAL Supply Depot",
+  "url": "https://coastal-depot.pages.dev/coastal_depot",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "OCTOPUS Chaos Lab",
+  "url": "https://ari-octopus.github.io/octopus-chaos-lab/octopus_chaos_lab",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Ask the Sender",
+  "url": "https://ask-the-sender.github.io/ask_the_sender",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Marrow Point Parcel",
+  "url": "https://marrow-point-parcel.github.io/parcel_desk",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Marrow Point Savings",
+  "url": "https://marrow-point-savings.github.io/savings_desk",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Somali Opportunity Network",
+  "url": "https://somali-opportunity-network.pages.dev/somali_opportunity_network",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "FairRelay Coordinator Hub",
+  "url": "https://fairrelay-hub.pages.dev/fairrelay_hub",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "FairRelay Pareto Arbiter",
+  "url": "https://fairrelay-arbiter.pages.dev/fair_arbiter",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Mercy Community Clinic (FairRelay)",
+  "url": "https://fairrelay-clinic.pages.dev/mercy_clinic",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Harbor Aid Co-op (FairRelay)",
+  "url": "https://fairrelay-coop.pages.dev/harbor_coop",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Nijama? (\u0ba8\u0bbf\u0b9c\u0bae\u0bbe?)",
+  "url": "https://nijama.tnjobs.site/nijama",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "TNJobs Pay",
+  "url": "https://pay.tnjobs.site/tnjobs_pay",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
  }
 ]
