@@ -736,8 +736,11 @@
  {
   "name": "RecallDesk",
   "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
-  "score": 100,
-  "must_fail": [],
+  "score": 0,
+  "must_fail": [
+   "MAN-01",
+   "MAN-02"
+  ],
   "should_fail": []
  },
  {
@@ -1124,14 +1127,12 @@
  {
   "name": "Webin Agentic Intel Hub",
   "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
-  "score": 88,
+  "score": 0,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "MAN-01",
+   "MAN-02"
   ],
-  "should_fail": [
-   "NET-07"
-  ]
+  "should_fail": []
  },
  {
   "name": "Trido",
@@ -1840,11 +1841,15 @@
  {
   "name": "VeriForge Audit",
   "url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
-  "score": 57,
+  "score": 87,
   "must_fail": [
-   "NET-01"
+   "NET-06",
+   "NET-08"
   ],
-  "should_fail": []
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
  },
  {
   "name": "Hitokoto",

@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-19 22:06 UTC",
+ "generated": "2026-12-20 22:21 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
   "listed": 202,
   "ok": 202,
-  "must_fail": 87,
-  "clean": 32
+  "must_fail": 88,
+  "clean": 31
  },
  "previous": {
-  "generated": "2026-12-18 22:46 UTC",
-  "listed": 187,
-  "ok": 187,
-  "must_fail": 74,
+  "generated": "2026-12-19 22:06 UTC",
+  "listed": 202,
+  "ok": 202,
+  "must_fail": 87,
   "clean": 32
  },
  "titles": {
@@ -782,8 +782,11 @@
   {
    "name": "RecallDesk",
    "url": "https://webinstudio-plugins.github.io/recalldesk/recall_desk",
-   "score": 100,
-   "must_fail": [],
+   "score": 0,
+   "must_fail": [
+    "MAN-01",
+    "MAN-02"
+   ],
    "should_fail": []
   },
   {
@@ -1170,14 +1173,12 @@
   {
    "name": "Webin Agentic Intel Hub",
    "url": "https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub",
-   "score": 88,
+   "score": 0,
    "must_fail": [
-    "NET-06",
-    "NET-08"
+    "MAN-01",
+    "MAN-02"
    ],
-   "should_fail": [
-    "NET-07"
-   ]
+   "should_fail": []
   },
   {
    "name": "Trido",
@@ -1886,11 +1887,15 @@
   {
    "name": "VeriForge Audit",
    "url": "https://ahawissenschaft.github.io/audit/veriforge_audit",
-   "score": 57,
+   "score": 87,
    "must_fail": [
-    "NET-01"
+    "NET-06",
+    "NET-08"
    ],
-   "should_fail": []
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
   },
   {
    "name": "Hitokoto",
