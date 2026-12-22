@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-20 22:21 UTC",
+ "generated": "2026-12-22 01:24 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 250,
+  "ok": 250,
+  "must_fail": 132,
+  "clean": 30
+ },
+ "previous": {
+  "generated": "2026-12-20 22:21 UTC",
   "listed": 202,
   "ok": 202,
   "must_fail": 88,
   "clean": 31
- },
- "previous": {
-  "generated": "2026-12-19 22:06 UTC",
-  "listed": 202,
-  "ok": 202,
-  "must_fail": 87,
-  "clean": 32
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -295,8 +295,10 @@
   {
    "name": "Holovessel 络宇",
    "url": "https://aphrogenes.com/holovessel/holovessel",
-   "score": 100,
-   "must_fail": [],
+   "score": 52,
+   "must_fail": [
+    "NET-01"
+   ],
    "should_fail": []
   },
   {
@@ -2146,6 +2148,598 @@
    ],
    "should_fail": [
     "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "ReleaseSignal",
+   "url": "https://releasesignal.ysangy.workers.dev/release_signal",
+   "score": 93,
+   "must_fail": [
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Open Web Colosseum",
+   "url": "https://open-web-colosseum.vercel.app/colosseum_arena",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Apex Supply",
+   "url": "https://owc-apex-supply.vercel.app/apex_supply",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Velvet Broker",
+   "url": "https://owc-velvet-broker.vercel.app/velvet_broker",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Ironclad Vault",
+   "url": "https://owc-ironclad-vault.vercel.app/ironclad_vault",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LocalRig Studio",
+   "url": "https://localrig-studio.vercel.app/localrig_studio",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ModelSpec Atlas",
+   "url": "https://modelspec-atlas.vercel.app/modelspec_atlas",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "DiodeLedger + KeyDiode",
+   "url": "https://diodeledger.pages.dev/diode_ledger",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Harbor Supply Industrial Parts (DiodeLedger Peer)",
+   "url": "https://harbor-supply-peer.pages.dev/harbor_supply",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Rogue Vendor Red-Team Testbed (DiodeLedger Peer)",
+   "url": "https://rogue-vendor-peer.pages.dev/rogue_vendor_testbed",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Firm Offer",
+   "url": "https://firm-offer.pages.dev/firm_offer_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Volta Audio (Firm Offer)",
+   "url": "https://voltaudio-shop.pages.dev/volta_audio",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Northbeam Electronics (Firm Offer)",
+   "url": "https://northbeam-electronics.pages.dev/northbeam_electronics",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Corner Gadget (Firm Offer)",
+   "url": "https://cornergadget-shop.pages.dev/corner_gadget",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "YourOwnAuto",
+   "url": "https://youownauto.vercel.app/carproof_concierge",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "YourOwnAuto NHTSA Audit Node",
+   "url": "https://youownauto-audit.vercel.app/carproof_audit_node",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Sow Clock",
+   "url": "https://wbavon.github.io/sow-clock/sow_clock",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Wren & Ash",
+   "url": "https://porden-merchant.vercel.app/merchant",
+   "score": 87,
+   "must_fail": [
+    "MAN-07"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Redwharf Couriers",
+   "url": "https://porden-courier.vercel.app/courier",
+   "score": 90,
+   "must_fail": [
+    "MAN-07"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-10",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Enque",
+   "url": "https://enque.live/enque",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Blanc",
+   "url": "https://blanc-travel.pages.dev/blanc_investigator",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Alderfield Airport (Blanc)",
+   "url": "https://alderfield-airport.pages.dev/alderfield_vault",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Larkspur Air (Blanc)",
+   "url": "https://larkspur-air.pages.dev/larkspur_vault",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Windbell Grand Hotel (Blanc)",
+   "url": "https://windbell-grand.pages.dev/windbell_vault",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LotGate Oracle",
+   "url": "https://lotgate-oracle.pages.dev/lotgate_oracle",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Promise Math",
+   "url": "https://promise-math.pages.dev/promise_math",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Sampling Plan Widget",
+   "url": "https://lotgate-plan-widget.pages.dev/plan_widget",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Lead Time Widget",
+   "url": "https://promise-lead-time-widget.pages.dev/lead_time_widget",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "TripMesh",
+   "url": "https://dividendforensics.github.io/tripmesh-agentic-web/tripmesh_concierge",
+   "score": 88,
+   "must_fail": [
+    "NET-04"
+   ],
+   "should_fail": [
+    "BRG-01",
+    "LNK-02",
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "WayWeave",
+   "url": "https://wayweave.mentarich.com/wayweave_coordinator",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "VisaDesk (WayWeave)",
+   "url": "https://visadesk.mentarich.com/visa_desk",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LocalStay (WayWeave)",
+   "url": "https://localstay.mentarich.com/local_stay",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LocalTours (WayWeave)",
+   "url": "https://localtours.mentarich.com/local_tours",
+   "score": 92,
+   "must_fail": [],
+   "should_fail": [
+    "MAN-08",
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LabelLens Desk",
+   "url": "https://nhatghost.github.io/labellens-desk/labellens_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "A1 NEET Mastery CBT",
+   "url": "https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt",
+   "score": 15,
+   "must_fail": [
+    "MAN-03"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "Study AI",
+   "url": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+   "score": 15,
+   "must_fail": [
+    "MAN-03"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "NutriShield Desk",
+   "url": "https://khanglvm.github.io/nutrishield-desk/nutrishield_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Haq",
+   "url": "https://haq-rights.netlify.app/haq_rights",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "PQ Agent Trust",
+   "url": "https://pqtrust.hero-apps.com/cayo_cacao_buyer",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Isla Cacao Cooperative (PQ Agent Trust)",
+   "url": "https://pqtrust-isla.vercel.app/isla_cacao_supplier",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Quick Cacao Traders (PQ Agent Trust)",
+   "url": "https://pqtrust-quick.vercel.app/quick_cacao_supplier",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Old Mill Cacao (PQ Agent Trust)",
+   "url": "https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Chit · Lena's Sponsor Desk",
+   "url": "https://sponsordesk-eight.vercel.app/sponsor_desk",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Chit · Fernwick brand desk",
+   "url": "https://fernwick-desk.vercel.app/brand_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Chit · Hopwell agency",
+   "url": "https://hopwell-agency.vercel.app/agency_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "SIAGA",
+   "url": "https://cheynax.github.io/siaga-agentic-web/siaga/siaga",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Posko Siaga",
+   "url": "https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Agent Passport",
+   "url": "https://agent-passport-ruby.vercel.app/agent_passport",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
     "NET-12"
    ]
   }
