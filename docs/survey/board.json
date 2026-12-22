@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-22 01:24 UTC",
+ "generated": "2026-12-22 23:50 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 269,
+  "ok": 269,
+  "must_fail": 148,
+  "clean": 31
+ },
+ "previous": {
+  "generated": "2026-12-22 01:24 UTC",
   "listed": 250,
   "ok": 250,
   "must_fail": 132,
   "clean": 30
- },
- "previous": {
-  "generated": "2026-12-20 22:21 UTC",
-  "listed": 202,
-  "ok": 202,
-  "must_fail": 88,
-  "clean": 31
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -295,10 +295,8 @@
   {
    "name": "Holovessel 络宇",
    "url": "https://aphrogenes.com/holovessel/holovessel",
-   "score": 52,
-   "must_fail": [
-    "NET-01"
-   ],
+   "score": 100,
+   "must_fail": [],
    "should_fail": []
   },
   {
@@ -1424,14 +1422,13 @@
   {
    "name": "Fresh Catch",
    "url": "https://lee2017-bit.github.io/Fresh-catch/fresh_catch",
-   "score": 87,
+   "score": 88,
    "must_fail": [
     "NET-06",
     "NET-08"
    ],
    "should_fail": [
-    "NET-07",
-    "NET-12"
+    "NET-07"
    ]
   },
   {
@@ -2741,6 +2738,234 @@
    "must_fail": [],
    "should_fail": [
     "NET-12"
+   ]
+  },
+  {
+   "name": "Strategy Pre-Study Desk",
+   "url": "https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Glassbox",
+   "url": "https://glassbox.kittenlabs.dev/glassbox_auditor",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "HarborHub Marine Registry",
+   "url": "https://harbor-hub.kittenlabs.dev/harbor_hub",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Altera News",
+   "url": "https://news.packetwraith.site/agent/altera_news",
+   "score": 93,
+   "must_fail": [
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Synthetic Panel",
+   "url": "https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Story Desk",
+   "url": "https://startupbros.github.io/agentic-web-caller-check/story_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Flight Rights Desk + Second Opinion Lab",
+   "url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "FinSecretary",
+   "url": "https://finsecretary.pages.dev/finsecretary",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Sketch Desk",
+   "url": "https://sketch-desk.vercel.app/sketch_desk",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Design Drill",
+   "url": "https://design-drill-one.vercel.app/design_drill",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "PranaYoga Specialist",
+   "url": "https://pranayoga-specialist.ai.studio/agents/prana-yoga",
+   "score": 10,
+   "must_fail": [
+    "MAN-02",
+    "MAN-03"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "ReturnRights Desk",
+   "url": "https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "SignalCheckerHQ Assistant",
+   "url": "https://signalcheckerhq.org/assistant/signalcheckerhq_assistant",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "ClaimLens",
+   "url": "https://claimlens-web.github.io/claimlens",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "StatutoryRights Desk",
+   "url": "https://statutory-rights-desk.github.io/statutory_rights",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Radar de natalidad agents",
+   "url": "https://radar-natalidad-agents.vercel.app/radar_guide",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Mi cole en 2030",
+   "url": "https://mi-cole-2030.vercel.app/school_planner",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Al límite agents",
+   "url": "https://al-limite-agent.vercel.app/al_limite_guide",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Pide el expediente",
+   "url": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
    ]
   }
  ]

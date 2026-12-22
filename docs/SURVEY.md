@@ -1,27 +1,27 @@
-# Survey of the listed agentic websites (2026-12-22 01:24 UTC)
+# Survey of the listed agentic websites (2026-12-22 23:50 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **250**; reachable and parsed: **250**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **132**
-- Clean (no failure or warning): **30**
+- Networks listed: **269**; reachable and parsed: **269**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **148**
+- Clean (no failure or warning): **31**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-12 | The front agent knows what to do when another site runs it | 135 |
-| NET-06 | Every agent has a function description and a tools list | 126 |
-| NET-08 | No server-only executable tools | 114 |
-| NET-07 | Callable agents expose JSON Schema inputs | 113 |
-| NET-10 | At least two agents (front agent plus a specialist) | 54 |
+| NET-12 | The front agent knows what to do when another site runs it | 144 |
+| NET-06 | Every agent has a function description and a tools list | 141 |
+| NET-08 | No server-only executable tools | 130 |
+| NET-07 | Callable agents expose JSON Schema inputs | 129 |
+| NET-10 | At least two agents (front agent plus a specialist) | 55 |
 | MAN-08 | Peer policy is closed with explicit allowed peers | 21 |
 | BRG-01 | The action bridge page loads for callers | 9 |
 | NET-04 | The network passes the reference runtime's validator | 8 |
 | LNK-02 | links.json bindings point to valid peer-network URLs | 7 |
+| MAN-02 | Other origins can read agent-manifest.json (CORS) | 5 |
 | MAN-01 | agent-manifest.json is published at the site base | 4 |
-| MAN-02 | Other origins can read agent-manifest.json (CORS) | 4 |
-| LNK-01 | links.json is published and readable by other origins | 3 |
+| MAN-03 | agent-manifest.json is valid JSON | 4 |
 
 ## Per site
 
@@ -31,10 +31,10 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Spare Hours](https://spare-hours-agent.vercel.app/spare_hours) | 0 | MAN-01, MAN-02 | — |
 | [RecallDesk](https://webinstudio-plugins.github.io/recalldesk/recall_desk) | 0 | MAN-01, MAN-02 | — |
 | [Webin Agentic Intel Hub](https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub) | 0 | MAN-01, MAN-02 | — |
+| [PranaYoga Specialist](https://pranayoga-specialist.ai.studio/agents/prana-yoga) | 10 | MAN-02, MAN-03 | — |
 | [SciLab 12](https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12) | 15 | MAN-03 | — |
 | [A1 NEET Mastery CBT](https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt) | 15 | MAN-03 | — |
 | [Study AI](https://remix-study-ai-3195.ai.studio/agents/study-ai) | 15 | MAN-03 | — |
-| [Holovessel 络宇](https://aphrogenes.com/holovessel/holovessel) | 52 | NET-01 | — |
 | [SVA Open Agentic Web Node](https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub) | 80 | MAN-06, NET-04 | BRG-01, LNK-02, MAN-08, NET-07, NET-12, NET-13 |
 | [BEZEN Reader](https://bezen-reader.netlify.app/bezen_reader) | 83 | NET-06, NET-08 | BRG-01, MAN-08, NET-07, NET-12 |
 | [Shop Around](https://shoparound.tororank.com/shop_around) | 85 | NET-06, NET-08 | BRG-01, NET-07, NET-12 |
@@ -45,7 +45,6 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [OpenWeb Trust & Discovery Hub](https://openweb-trust-hub-493778987621.us-central1.run.app/openweb_trust_hub) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Saffron Table (demo café)](https://saffron-table-demo-87x.pages.dev/saffron_table) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Prazo Certo](https://prazo-certo.designmaster.workers.dev/prazo_certo) | 87 | NET-06, NET-08 | NET-07, NET-12 |
-| [Fresh Catch](https://lee2017-bit.github.io/Fresh-catch/fresh_catch) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [CareRelay Desk](https://carerelay-desk.vercel.app/carerelay_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [CareBenefits Oracle](https://carebenefits-oracle.vercel.app/carebenefits_oracle) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [CareAccess Directory](https://careaccess-directory.vercel.app/careaccess_directory) | 87 | NET-06, NET-08 | NET-07, NET-12 |
@@ -105,6 +104,15 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Old Mill Cacao (PQ Agent Trust)](https://pqtrust-oldmill.vercel.app/old_mill_cacao_supplier) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Chit · Lena's Sponsor Desk](https://sponsordesk-eight.vercel.app/sponsor_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [SIAGA](https://cheynax.github.io/siaga-agentic-web/siaga/siaga) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Strategy Pre-Study Desk](https://robin1987china.github.io/strategy-pre-study-desk/strategy_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [HarborHub Marine Registry](https://harbor-hub.kittenlabs.dev/harbor_hub) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Synthetic Panel](https://startupbros-com.github.io/synthetic-panel-agent/synthetic_panel) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Flight Rights Desk + Second Opinion Lab](https://leesm9840.github.io/flight-rights-desk/flight_rights_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [FinSecretary](https://finsecretary.pages.dev/finsecretary) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Sketch Desk](https://sketch-desk.vercel.app/sketch_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [SignalCheckerHQ Assistant](https://signalcheckerhq.org/assistant/signalcheckerhq_assistant) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [StatutoryRights Desk](https://statutory-rights-desk.github.io/statutory_rights) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Radar de natalidad agents](https://radar-natalidad-agents.vercel.app/radar_guide) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Agent Customs](https://montbaga.github.io/agent-customs/agent_customs) | 88 | NET-06, NET-08 | NET-07 |
 | [AegisWeave](https://pecopeko.github.io/aegisweave/aegisweave_hub) | 88 | NET-04 | BRG-01, LNK-02, MAN-08, NET-12 |
 | [Rayo](https://akshit9162.github.io/rayo/rayo) | 88 | NET-06, NET-08 | NET-07 |
@@ -119,6 +127,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Cek Izin Pindar](https://cek-izin-pindar.vercel.app/cek_izin_pindar) | 88 | NET-06, NET-08 | NET-07 |
 | [Forge Arena](https://arena.timeprooflabs.com/agentic/forge_arena) | 88 | NET-06, NET-08 | NET-07 |
 | [SpecDrift Desk](https://letschatua-source.github.io/specdrift-desk/specdrift) | 88 | NET-06, NET-08 | NET-07 |
+| [Fresh Catch](https://lee2017-bit.github.io/Fresh-catch/fresh_catch) | 88 | NET-06, NET-08 | NET-07 |
 | [Replication Desk](https://replication-desk.pages.dev/replication_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [OPC Fleet Studio](https://fleet.whyiyhw.com/opc_fleet_console) | 88 | NET-06, NET-08 | NET-07 |
 | [OPC Review Desk](https://review.whyiyhw.com/review_desk) | 88 | NET-06, NET-08 | NET-07 |
@@ -151,6 +160,12 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Chit · Fernwick brand desk](https://fernwick-desk.vercel.app/brand_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [Chit · Hopwell agency](https://hopwell-agency.vercel.app/agency_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [Posko Siaga](https://cheynax.github.io/siaga-agentic-web/posko-siaga/posko_siaga) | 88 | NET-06, NET-08 | NET-07 |
+| [Glassbox](https://glassbox.kittenlabs.dev/glassbox_auditor) | 88 | NET-06, NET-08 | NET-07 |
+| [Story Desk](https://startupbros.github.io/agentic-web-caller-check/story_desk) | 88 | NET-06, NET-08 | NET-07 |
+| [Design Drill](https://design-drill-one.vercel.app/design_drill) | 88 | NET-06, NET-08 | NET-07 |
+| [ReturnRights Desk](https://zheniaterehanew-ui.github.io/returnrights-desk/returnrights_desk) | 88 | NET-06, NET-08 | NET-07 |
+| [ClaimLens](https://claimlens-web.github.io/claimlens) | 88 | NET-06, NET-08 | NET-07 |
+| [Mi cole en 2030](https://mi-cole-2030.vercel.app/school_planner) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [Redwharf Couriers](https://porden-courier.vercel.app/courier) | 90 | MAN-07 | MAN-08, NET-10, NET-12 |
@@ -174,6 +189,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Svitlo Planner](https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner) | 93 | NET-08 | NET-12 |
 | [ReleaseSignal](https://releasesignal.ysangy.workers.dev/release_signal) | 93 | NET-08 | NET-12 |
 | [WayWeave](https://wayweave.mentarich.com/wayweave_coordinator) | 93 | — | NET-06, NET-12 |
+| [Altera News](https://news.packetwraith.site/agent/altera_news) | 93 | NET-08 | NET-07 |
 | [CityGlide Autonomous Fleet](https://pnrs.is-a.dev/rides/cityglide_transfer) | 95 | — | MAN-08, NET-10, NET-12 |
 | [MetroPass Experiences](https://pnrs.is-a.dev/experiences/metropass_experiences) | 95 | — | MAN-08, NET-10, NET-12 |
 | [Power Corner (demo)](https://power-corner.mddatatools.com/power_corner) | 95 | NET-08 | — |
@@ -247,12 +263,15 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Guild Street](https://guildstreet.site/guild_desk) | 98 | — | NET-12 |
 | [Ask the Sender](https://ask-the-sender.github.io/ask_the_sender) | 98 | — | NET-12 |
 | [Agent Passport](https://agent-passport-ruby.vercel.app/agent_passport) | 98 | — | NET-12 |
+| [Al límite agents](https://al-limite-agent.vercel.app/al_limite_guide) | 98 | — | NET-12 |
+| [Pide el expediente](https://pide-el-expediente.vercel.app/pide_el_expediente) | 98 | — | NET-10 |
 | [Shutdown Clerk](https://shutdown-clerk.pages.dev/shutdown_clerk) | 100 | — | — |
 | [Plainly (agentic edition)](https://sainath998.github.io/plainly-agent/plainly_document_helper) | 100 | — | — |
 | [Three Numbers](https://ledenti.github.io/trois-nombres/three_numbers) | 100 | — | — |
 | [Retrofit](https://retrofit.thecreativetoken.com/retrofit_guide) | 100 | — | — |
 | [Brief Desk](https://agenticsystemcore.com/desk/brief_desk) | 100 | — | — |
 | [Trip Relay](https://pham-canh.github.io/trip-relay/skyline_air) | 100 | — | — |
+| [Holovessel 络宇](https://aphrogenes.com/holovessel/holovessel) | 100 | — | — |
 | [OpenRFQ Procurement Desk](https://lab-buyer.komalvardhan.com/procurement_desk) | 100 | — | — |
 | [Readout](https://trial-readout.pages.dev/drug_catalyst_explainer) | 100 | — | — |
 | [SpendLens Desk](https://lenhihaoseo.github.io/spendlens-desk/spendlens_advisor) | 100 | — | — |
