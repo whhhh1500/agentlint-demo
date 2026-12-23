@@ -280,6 +280,28 @@
   "should_fail": []
  },
  {
+  "name": "OpenRFQ Supplier A",
+  "url": "https://lab-sa.komalvardhan.com/supplier_a",
+  "score": 93,
+  "must_fail": [
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "OpenRFQ Supplier B",
+  "url": "https://lab-sb.komalvardhan.com/supplier_b",
+  "score": 93,
+  "must_fail": [
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
   "name": "VoiceLoom",
   "url": "https://linhnguyen-gt.github.io/voiceloom/voiceloom",
   "score": 98,
@@ -2540,7 +2562,7 @@
  },
  {
   "name": "Study AI",
-  "url": "https://remix-study-ai-3195.ai.studio/agents/study-ai",
+  "url": "https://study-ai-3195.ai.studio/agents/study-ai",
   "score": 15,
   "must_fail": [
    "MAN-03"
@@ -2916,6 +2938,251 @@
  {
   "name": "Pide el expediente",
   "url": "https://pide-el-expediente.vercel.app/pide_el_expediente",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10"
+  ]
+ },
+ {
+  "name": "Cutline",
+  "url": "https://creator-studio-pi-three.vercel.app/cutline_studio",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Pattern Atlas",
+  "url": "https://pattern-atlas-omega.vercel.app/pattern_atlas",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Lostline",
+  "url": "https://lostline.vercel.app/lostline",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Port Calder Airport Lost Property (Lostline)",
+  "url": "https://calder-airport-lost.vercel.app/calder_airport_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Calder Metro Lost Property Office (Lostline)",
+  "url": "https://calder-metro-lost.vercel.app/calder_metro_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Riverside Stadium Guest Services (Lostline)",
+  "url": "https://riverside-stadium-lost.vercel.app/riverside_stadium_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Blue Cab Co-op Lost Property (Lostline)",
+  "url": "https://bluecab-lost.vercel.app/bluecab_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "ToneAge Agent",
+  "url": "https://mrkeltron.github.io/toneage-agent/toneage_agent",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "ReleasePulse Desk",
+  "url": "https://panzertg.github.io/release-pulse-desk/release_pulse_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "LabCommons Researcher Desk",
+  "url": "https://labcommons.rajathgadagkar.workers.dev/labcommons_desk",
+  "score": 100,
+  "must_fail": [],
+  "should_fail": []
+ },
+ {
+  "name": "Helios Core Facility (LabCommons)",
+  "url": "https://labcommons-facility.rajathgadagkar.workers.dev/helios_core_facility",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Vanguard BioStock & EHS (LabCommons)",
+  "url": "https://labcommons-stockroom.rajathgadagkar.workers.dev/vanguard_biosafety_stockroom",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Bechna Agentic Mesh",
+  "url": "https://bechna-agentic.pages.dev/bechna_mesh",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "UpiDrop Agentic Settlement",
+  "url": "https://upidrop-agentic.pages.dev/upidrop_settlement",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Like Her",
+  "url": "https://hk-cognizant-agenticweb.fly.dev/lh/like_her",
+  "score": 92,
+  "must_fail": [],
+  "should_fail": [
+   "NET-06",
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "QueryGuard",
+  "url": "https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "First Hour",
+  "url": "https://first-hour-help.pages.dev/first_hour",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Dispatch Lab",
+  "url": "https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Handshake",
+  "url": "https://tqthinh704.github.io/handshake-agentic-web/handshake",
+  "score": 85,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "MAN-08",
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "ZeroBots",
+  "url": "https://zerobots.network/agentic/zerobots",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Fair Drop",
+  "url": "https://fairdrop.zerobots.network/fair_drop",
   "score": 98,
   "must_fail": [],
   "should_fail": [
