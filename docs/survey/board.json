@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-23 23:44 UTC",
+ "generated": "2026-12-24 23:28 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 298,
+  "ok": 298,
+  "must_fail": 170,
+  "clean": 33
+ },
+ "previous": {
+  "generated": "2026-12-23 23:44 UTC",
   "listed": 292,
   "ok": 292,
   "must_fail": 165,
   "clean": 32
- },
- "previous": {
-  "generated": "2026-12-22 23:50 UTC",
-  "listed": 269,
-  "ok": 269,
-  "must_fail": 148,
-  "clean": 31
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -2801,8 +2801,8 @@
    ]
   },
   {
-   "name": "Altera News",
-   "url": "https://news.packetwraith.site/agent/altera_news",
+   "name": "Agent News",
+   "url": "https://news.packetwraith.site/agent/agent_news",
    "score": 93,
    "must_fail": [
     "NET-08"
@@ -3233,6 +3233,74 @@
    "must_fail": [],
    "should_fail": [
     "NET-10"
+   ]
+  },
+  {
+   "name": "Universal Socket (萬用插座)",
+   "url": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
+  },
+  {
+   "name": "Broomwagon",
+   "url": "https://broomwagon.pages.dev/broomwagon",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Nilgai Coast 113 (Broomwagon)",
+   "url": "https://nilgai-coast-113.pages.dev/nilgai_coast_113",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Kettle Ghat 50 (Broomwagon)",
+   "url": "https://kettle-ghat-50.pages.dev/kettle_ghat_50",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Mendby",
+   "url": "https://mendby.pages.dev/mendby",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "MeetupWeave",
+   "url": "https://pythonzjw.github.io/meetup-weave/meetup_weave",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
    ]
   }
  ]

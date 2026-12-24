@@ -2755,8 +2755,8 @@
   ]
  },
  {
-  "name": "Altera News",
-  "url": "https://news.packetwraith.site/agent/altera_news",
+  "name": "Agent News",
+  "url": "https://news.packetwraith.site/agent/agent_news",
   "score": 93,
   "must_fail": [
    "NET-08"
@@ -3187,6 +3187,74 @@
   "must_fail": [],
   "should_fail": [
    "NET-10"
+  ]
+ },
+ {
+  "name": "Universal Socket (\u842c\u7528\u63d2\u5ea7)",
+  "url": "https://2738777-ai.github.io/agentic-trust-hub/trust_hub",
+  "score": 100,
+  "must_fail": [],
+  "should_fail": []
+ },
+ {
+  "name": "Broomwagon",
+  "url": "https://broomwagon.pages.dev/broomwagon",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Nilgai Coast 113 (Broomwagon)",
+  "url": "https://nilgai-coast-113.pages.dev/nilgai_coast_113",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Kettle Ghat 50 (Broomwagon)",
+  "url": "https://kettle-ghat-50.pages.dev/kettle_ghat_50",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Mendby",
+  "url": "https://mendby.pages.dev/mendby",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "MeetupWeave",
+  "url": "https://pythonzjw.github.io/meetup-weave/meetup_weave",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
   ]
  }
 ]

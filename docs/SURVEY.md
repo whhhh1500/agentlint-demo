@@ -1,19 +1,19 @@
-# Survey of the listed agentic websites (2026-12-23 23:44 UTC)
+# Survey of the listed agentic websites (2026-12-24 23:28 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **292**; reachable and parsed: **292**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **165**
-- Clean (no failure or warning): **32**
+- Networks listed: **298**; reachable and parsed: **298**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **170**
+- Clean (no failure or warning): **33**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-12 | The front agent knows what to do when another site runs it | 158 |
-| NET-06 | Every agent has a function description and a tools list | 157 |
-| NET-08 | No server-only executable tools | 147 |
-| NET-07 | Callable agents expose JSON Schema inputs | 144 |
+| NET-06 | Every agent has a function description and a tools list | 162 |
+| NET-12 | The front agent knows what to do when another site runs it | 159 |
+| NET-08 | No server-only executable tools | 152 |
+| NET-07 | Callable agents expose JSON Schema inputs | 149 |
 | NET-10 | At least two agents (front agent plus a specialist) | 59 |
 | MAN-08 | Peer policy is closed with explicit allowed peers | 22 |
 | BRG-01 | The action bridge page loads for callers | 9 |
@@ -121,6 +121,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [UpiDrop Agentic Settlement](https://upidrop-agentic.pages.dev/upidrop_settlement) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [QueryGuard](https://wispy-smoke-159a.nachotorres1996.workers.dev/queryguard) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Dispatch Lab](https://schultzenator.github.io/dispatch-lab-agentic/dispatch_lab) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [MeetupWeave](https://pythonzjw.github.io/meetup-weave/meetup_weave) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Agent Customs](https://montbaga.github.io/agent-customs/agent_customs) | 88 | NET-06, NET-08 | NET-07 |
 | [AegisWeave](https://pecopeko.github.io/aegisweave/aegisweave_hub) | 88 | NET-04 | BRG-01, LNK-02, MAN-08, NET-12 |
 | [Rayo](https://akshit9162.github.io/rayo/rayo) | 88 | NET-06, NET-08 | NET-07 |
@@ -181,6 +182,10 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Blue Cab Co-op Lost Property (Lostline)](https://bluecab-lost.vercel.app/bluecab_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [Bechna Agentic Mesh](https://bechna-agentic.pages.dev/bechna_mesh) | 88 | NET-06, NET-08 | NET-07 |
 | [First Hour](https://first-hour-help.pages.dev/first_hour) | 88 | NET-06, NET-08 | NET-07 |
+| [Broomwagon](https://broomwagon.pages.dev/broomwagon) | 88 | NET-06, NET-08 | NET-07 |
+| [Nilgai Coast 113 (Broomwagon)](https://nilgai-coast-113.pages.dev/nilgai_coast_113) | 88 | NET-06, NET-08 | NET-07 |
+| [Kettle Ghat 50 (Broomwagon)](https://kettle-ghat-50.pages.dev/kettle_ghat_50) | 88 | NET-06, NET-08 | NET-07 |
+| [Mendby](https://mendby.pages.dev/mendby) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [Redwharf Couriers](https://porden-courier.vercel.app/courier) | 90 | MAN-07 | MAN-08, NET-10, NET-12 |
@@ -207,7 +212,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Svitlo Planner](https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner) | 93 | NET-08 | NET-12 |
 | [ReleaseSignal](https://releasesignal.ysangy.workers.dev/release_signal) | 93 | NET-08 | NET-12 |
 | [WayWeave](https://wayweave.mentarich.com/wayweave_coordinator) | 93 | — | NET-06, NET-12 |
-| [Altera News](https://news.packetwraith.site/agent/altera_news) | 93 | NET-08 | NET-07 |
+| [Agent News](https://news.packetwraith.site/agent/agent_news) | 93 | NET-08 | NET-07 |
 | [CityGlide Autonomous Fleet](https://pnrs.is-a.dev/rides/cityglide_transfer) | 95 | — | MAN-08, NET-10, NET-12 |
 | [MetroPass Experiences](https://pnrs.is-a.dev/experiences/metropass_experiences) | 95 | — | MAN-08, NET-10, NET-12 |
 | [Power Corner (demo)](https://power-corner.mddatatools.com/power_corner) | 95 | NET-08 | — |
@@ -319,3 +324,4 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [DramaDesk](https://seed949.github.io/dramadesk/dramadesk) | 100 | — | — |
 | [AccessRelay](https://coordinator-peach.vercel.app/accessrelay_planner) | 100 | — | — |
 | [LabCommons Researcher Desk](https://labcommons.rajathgadagkar.workers.dev/labcommons_desk) | 100 | — | — |
+| [Universal Socket (萬用插座)](https://2738777-ai.github.io/agentic-trust-hub/trust_hub) | 100 | — | — |
