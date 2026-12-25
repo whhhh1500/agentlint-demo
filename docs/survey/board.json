@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24 23:28 UTC",
+ "generated": "2026-12-25 23:26 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 320,
+  "ok": 320,
+  "must_fail": 189,
+  "clean": 35
+ },
+ "previous": {
+  "generated": "2026-12-24 23:28 UTC",
   "listed": 298,
   "ok": 298,
   "must_fail": 170,
   "clean": 33
- },
- "previous": {
-  "generated": "2026-12-23 23:44 UTC",
-  "listed": 292,
-  "ok": 292,
-  "must_fail": 165,
-  "clean": 32
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -71,9 +71,8 @@
   {
    "name": "Agent Customs",
    "url": "https://montbaga.github.io/agent-customs/agent_customs",
-   "score": 88,
+   "score": 93,
    "must_fail": [
-    "NET-06",
     "NET-08"
    ],
    "should_fail": [
@@ -110,11 +109,8 @@
   {
    "name": "Deadline Desk",
    "url": "https://deadline-desk-agent.vercel.app/deadline_desk",
-   "score": 0,
-   "must_fail": [
-    "MAN-01",
-    "MAN-02"
-   ],
+   "score": 100,
+   "must_fail": [],
    "should_fail": []
   },
   {
@@ -171,12 +167,11 @@
   {
    "name": "Spare Hours",
    "url": "https://spare-hours-agent.vercel.app/spare_hours",
-   "score": 0,
-   "must_fail": [
-    "MAN-01",
-    "MAN-02"
-   ],
-   "should_fail": []
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-10"
+   ]
   },
   {
    "name": "BacaJelas",
@@ -2803,13 +2798,9 @@
   {
    "name": "Agent News",
    "url": "https://news.packetwraith.site/agent/agent_news",
-   "score": 93,
-   "must_fail": [
-    "NET-08"
-   ],
-   "should_fail": [
-    "NET-07"
-   ]
+   "score": 100,
+   "must_fail": [],
+   "should_fail": []
   },
   {
    "name": "Synthetic Panel",
@@ -3301,6 +3292,285 @@
    "should_fail": [
     "NET-07",
     "NET-12"
+   ]
+  },
+  {
+   "name": "VerdictSLA",
+   "url": "https://mrabhigyan.github.io/verdict-sla/verdict_sla",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ScopeShield",
+   "url": "https://arbazk07.github.io/scopeshield-agentic-web/scopeshield_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "PayRail Oracle",
+   "url": "https://payrail-oracle.vercel.app/payrail_oracle",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Before You Pay",
+   "url": "https://check-before-you-pay.vercel.app/before_you_pay",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "CreditBridge",
+   "url": "https://gek1t.github.io/creditbridge/creditbridge_workbench",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Northbridge Institute of Technology Transfer Desk",
+   "url": "https://northbridge-registrar.vercel.app/northbridge_registrar",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "OpenCBAM Studio",
+   "url": "https://opencbam-studio.vercel.app/opencbam_studio",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "FjordMetal Mill AS",
+   "url": "https://fjordmetal-mill.vercel.app/fjordmetal_mill",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "CBAM Rules Reference",
+   "url": "https://cbam-rules-oracle.vercel.app/cbam_rules_oracle",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Shine Your Eye",
+   "url": "https://shine-your-eye.theguynextdoor0210.workers.dev/shine_your_eye",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Oja Corner",
+   "url": "https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "SameDayDesk Agentic Conformance Network",
+   "url": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/samedaydesk_conformance",
+   "score": 93,
+   "must_fail": [
+    "NET-09"
+   ],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Open Docent",
+   "url": "https://open-docent.open-docent.workers.dev/open_docent",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Collection Node: Art Institute of Chicago (unofficial)",
+   "url": "https://open-docent-aic.open-docent.workers.dev/aic_collection",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Collection Node: Cleveland Museum of Art (unofficial)",
+   "url": "https://open-docent-cma.open-docent.workers.dev/cma_collection",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Collection Node: The Met (unofficial)",
+   "url": "https://open-docent-met.open-docent.workers.dev/met_collection",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Open Handoff — KYB Vault Hub",
+   "url": "https://open-handoff-hub.pages.dev/open_handoff",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ClearRail Payments (Open Handoff)",
+   "url": "https://clearrail-kyb.pages.dev/clearrail_payments",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Meridian Supply Co. (Open Handoff)",
+   "url": "https://meridian-kyb.pages.dev/meridian_supply",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "AgentTrust Web",
+   "url": "https://kentsmallt.github.io/agenttrust-web/agenttrust",
+   "score": 86,
+   "must_fail": [
+    "MAN-06",
+    "NET-04"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Counterweight Guard",
+   "url": "https://counterweight.borednotbored.com/counterweight_guard",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Benchmark Lens",
+   "url": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens",
+   "score": 88,
+   "must_fail": [
+    "MAN-06"
+   ],
+   "should_fail": [
+    "BRG-01",
+    "MAN-08",
+    "NET-12",
+    "NET-13"
    ]
   }
  ]
