@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-25 23:26 UTC",
+ "generated": "2026-12-26 22:47 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
+  "listed": 334,
+  "ok": 334,
+  "must_fail": 202,
+  "clean": 35
+ },
+ "previous": {
+  "generated": "2026-12-25 23:26 UTC",
   "listed": 320,
   "ok": 320,
   "must_fail": 189,
   "clean": 35
- },
- "previous": {
-  "generated": "2026-12-24 23:28 UTC",
-  "listed": 298,
-  "ok": 298,
-  "must_fail": 170,
-  "clean": 33
  },
  "titles": {
   "BRG-01": "The action bridge page loads for callers",
@@ -3272,9 +3272,8 @@
   {
    "name": "Mendby",
    "url": "https://mendby.pages.dev/mendby",
-   "score": 88,
+   "score": 93,
    "must_fail": [
-    "NET-06",
     "NET-08"
    ],
    "should_fail": [
@@ -3562,15 +3561,192 @@
   {
    "name": "Benchmark Lens",
    "url": "https://benchmark-lens-app.vercel.app/agents/benchmark_lens",
-   "score": 88,
+   "score": 83,
    "must_fail": [
-    "MAN-06"
+    "MAN-06",
+    "NET-08"
    ],
    "should_fail": [
-    "BRG-01",
     "MAN-08",
+    "NET-07",
     "NET-12",
     "NET-13"
+   ]
+  },
+  {
+   "name": "SolScope Agentic",
+   "url": "https://luemeng520-ops.github.io/solscope-agentic/solscope_agentic",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "YuiDeck",
+   "url": "https://cherry7593.github.io/YuiDeck/yui_deck",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "RuleForge Web",
+   "url": "https://vaquewei.github.io/ruleforge-web/ruleforge_studio",
+   "score": 85,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "TAPE",
+   "url": "https://itsolaph.github.io/tape/trace_doctor",
+   "score": 93,
+   "must_fail": [],
+   "should_fail": [
+    "NET-06",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Kestrel Test Desk",
+   "url": "https://nihadmemmedli.github.io/kestrel-test-desk/kestrel_test_desk",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "OutageBench",
+   "url": "https://outage-bench.pages.dev/outage_bench",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ExitDoor",
+   "url": "https://romanfjose.github.io/exitdoor/exitdoor_desk",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ESSM Agentify Studio",
+   "url": "https://agentify.essm.cloud/agentify_studio",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "ApexLab Diagnostics (ESSM Showcase)",
+   "url": "https://lab.agentic.essm.cloud/diagnostic_lab",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "MedPlus Community Pharmacy (ESSM Showcase)",
+   "url": "https://pharmacy.agentic.essm.cloud/pharmacy_store",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "CareRoute",
+   "url": "https://careroute-tau.vercel.app/careroute_coordinator",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "MAN-08",
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Riverbend Health Clinic (CareRoute)",
+   "url": "https://riverbend-clinic.vercel.app/riverbend_clinic",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Riverbend Rides (CareRoute)",
+   "url": "https://riverbend-rides.vercel.app/riverbend_rides",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "Riverbend Pharmacy (CareRoute)",
+   "url": "https://riverbend-pharmacy.vercel.app/riverbend_pharmacy",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
    ]
   }
  ]

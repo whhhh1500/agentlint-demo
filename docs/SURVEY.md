@@ -1,22 +1,22 @@
-# Survey of the listed agentic websites (2026-12-25 23:26 UTC)
+# Survey of the listed agentic websites (2026-12-26 22:47 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **320**; reachable and parsed: **320**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **189**
+- Networks listed: **334**; reachable and parsed: **334**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **202**
 - Clean (no failure or warning): **35**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-06 | Every agent has a function description and a tools list | 180 |
-| NET-12 | The front agent knows what to do when another site runs it | 174 |
-| NET-08 | No server-only executable tools | 170 |
-| NET-07 | Callable agents expose JSON Schema inputs | 167 |
+| NET-06 | Every agent has a function description and a tools list | 193 |
+| NET-08 | No server-only executable tools | 184 |
+| NET-07 | Callable agents expose JSON Schema inputs | 181 |
+| NET-12 | The front agent knows what to do when another site runs it | 180 |
 | NET-10 | At least two agents (front agent plus a specialist) | 60 |
-| MAN-08 | Peer policy is closed with explicit allowed peers | 25 |
-| BRG-01 | The action bridge page loads for callers | 10 |
+| MAN-08 | Peer policy is closed with explicit allowed peers | 30 |
+| BRG-01 | The action bridge page loads for callers | 9 |
 | NET-04 | The network passes the reference runtime's validator | 9 |
 | LNK-02 | links.json bindings point to valid peer-network URLs | 7 |
 | MAN-03 | agent-manifest.json is valid JSON | 4 |
@@ -35,8 +35,10 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Study AI](https://study-ai-3195.ai.studio/agents/study-ai) | 15 | MAN-03 | — |
 | [SVA Open Agentic Web Node](https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub) | 80 | MAN-06, NET-04 | BRG-01, LNK-02, MAN-08, NET-07, NET-12, NET-13 |
 | [BEZEN Reader](https://bezen-reader.netlify.app/bezen_reader) | 83 | NET-06, NET-08 | BRG-01, MAN-08, NET-07, NET-12 |
+| [Benchmark Lens](https://benchmark-lens-app.vercel.app/agents/benchmark_lens) | 83 | MAN-06, NET-08 | MAN-08, NET-07, NET-12, NET-13 |
 | [Shop Around](https://shoparound.tororank.com/shop_around) | 85 | NET-06, NET-08 | BRG-01, NET-07, NET-12 |
 | [Handshake](https://tqthinh704.github.io/handshake-agentic-web/handshake) | 85 | NET-06, NET-08 | MAN-08, NET-07, NET-12 |
+| [RuleForge Web](https://vaquewei.github.io/ruleforge-web/ruleforge_studio) | 85 | NET-06, NET-08 | MAN-08, NET-07, NET-12 |
 | [AgentTrust Web](https://kentsmallt.github.io/agenttrust-web/agenttrust) | 86 | MAN-06, NET-04 | MAN-08, NET-12 |
 | [Agent Crash Test](https://d3c7h3snp0n4hj.cloudfront.net/agent_crash_test) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [AgenticFab](https://kietvt3195.github.io/agentic-fab/agentic_fab) | 87 | NET-04 | BRG-01, LNK-01, MAN-08, NET-12 |
@@ -134,6 +136,14 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [ClearRail Payments (Open Handoff)](https://clearrail-kyb.pages.dev/clearrail_payments) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Meridian Supply Co. (Open Handoff)](https://meridian-kyb.pages.dev/meridian_supply) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [Counterweight Guard](https://counterweight.borednotbored.com/counterweight_guard) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Kestrel Test Desk](https://nihadmemmedli.github.io/kestrel-test-desk/kestrel_test_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [ESSM Agentify Studio](https://agentify.essm.cloud/agentify_studio) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
+| [ApexLab Diagnostics (ESSM Showcase)](https://lab.agentic.essm.cloud/diagnostic_lab) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
+| [MedPlus Community Pharmacy (ESSM Showcase)](https://pharmacy.agentic.essm.cloud/pharmacy_store) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
+| [CareRoute](https://careroute-tau.vercel.app/careroute_coordinator) | 87 | NET-06, NET-08 | MAN-08, NET-07 |
+| [Riverbend Health Clinic (CareRoute)](https://riverbend-clinic.vercel.app/riverbend_clinic) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Riverbend Rides (CareRoute)](https://riverbend-rides.vercel.app/riverbend_rides) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [Riverbend Pharmacy (CareRoute)](https://riverbend-pharmacy.vercel.app/riverbend_pharmacy) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [AegisWeave](https://pecopeko.github.io/aegisweave/aegisweave_hub) | 88 | NET-04 | BRG-01, LNK-02, MAN-08, NET-12 |
 | [Rayo](https://akshit9162.github.io/rayo/rayo) | 88 | NET-06, NET-08 | NET-07 |
 | [Jeonse Guard · 보증금 지킴이](https://jeonse-guard.pages.dev/jeonse_guard) | 88 | NET-06, NET-08 | NET-07 |
@@ -196,14 +206,16 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Broomwagon](https://broomwagon.pages.dev/broomwagon) | 88 | NET-06, NET-08 | NET-07 |
 | [Nilgai Coast 113 (Broomwagon)](https://nilgai-coast-113.pages.dev/nilgai_coast_113) | 88 | NET-06, NET-08 | NET-07 |
 | [Kettle Ghat 50 (Broomwagon)](https://kettle-ghat-50.pages.dev/kettle_ghat_50) | 88 | NET-06, NET-08 | NET-07 |
-| [Mendby](https://mendby.pages.dev/mendby) | 88 | NET-06, NET-08 | NET-07 |
 | [VerdictSLA](https://mrabhigyan.github.io/verdict-sla/verdict_sla) | 88 | NET-06, NET-08 | NET-07 |
 | [ScopeShield](https://arbazk07.github.io/scopeshield-agentic-web/scopeshield_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [Before You Pay](https://check-before-you-pay.vercel.app/before_you_pay) | 88 | NET-06, NET-08 | NET-07 |
 | [CreditBridge](https://gek1t.github.io/creditbridge/creditbridge_workbench) | 88 | NET-06, NET-08 | NET-07 |
 | [OpenCBAM Studio](https://opencbam-studio.vercel.app/opencbam_studio) | 88 | NET-06, NET-08 | NET-07 |
 | [Oja Corner](https://oja-corner-demo.theguynextdoor0210.workers.dev/oja_corner) | 88 | NET-06, NET-08 | NET-07 |
-| [Benchmark Lens](https://benchmark-lens-app.vercel.app/agents/benchmark_lens) | 88 | MAN-06 | BRG-01, MAN-08, NET-12, NET-13 |
+| [SolScope Agentic](https://luemeng520-ops.github.io/solscope-agentic/solscope_agentic) | 88 | NET-06, NET-08 | NET-07 |
+| [YuiDeck](https://cherry7593.github.io/YuiDeck/yui_deck) | 88 | NET-06, NET-08 | NET-07 |
+| [OutageBench](https://outage-bench.pages.dev/outage_bench) | 88 | NET-06, NET-08 | NET-07 |
+| [ExitDoor](https://romanfjose.github.io/exitdoor/exitdoor_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [Redwharf Couriers](https://porden-courier.vercel.app/courier) | 90 | MAN-07 | MAN-08, NET-10, NET-12 |
@@ -231,7 +243,9 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Svitlo Planner](https://kolesnichenko575-boop.github.io/svitlo-planner/svitlo_planner) | 93 | NET-08 | NET-12 |
 | [ReleaseSignal](https://releasesignal.ysangy.workers.dev/release_signal) | 93 | NET-08 | NET-12 |
 | [WayWeave](https://wayweave.mentarich.com/wayweave_coordinator) | 93 | — | NET-06, NET-12 |
+| [Mendby](https://mendby.pages.dev/mendby) | 93 | NET-08 | NET-07 |
 | [SameDayDesk Agentic Conformance Network](https://samedaydesk-agentic-conformance-network-production.up.railway.app/samedaydesk_conformance) | 93 | NET-09 | NET-12 |
+| [TAPE](https://itsolaph.github.io/tape/trace_doctor) | 93 | — | NET-06, NET-12 |
 | [CityGlide Autonomous Fleet](https://pnrs.is-a.dev/rides/cityglide_transfer) | 95 | — | MAN-08, NET-10, NET-12 |
 | [MetroPass Experiences](https://pnrs.is-a.dev/experiences/metropass_experiences) | 95 | — | MAN-08, NET-10, NET-12 |
 | [Power Corner (demo)](https://power-corner.mddatatools.com/power_corner) | 95 | NET-08 | — |
