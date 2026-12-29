@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-27 22:52 UTC",
+ "generated": "2026-12-29 02:24 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
-  "listed": 357,
-  "ok": 357,
-  "must_fail": 224,
+  "listed": 363,
+  "ok": 363,
+  "must_fail": 230,
   "clean": 35
  },
  "previous": {
-  "generated": "2026-12-26 22:47 UTC",
-  "listed": 334,
-  "ok": 334,
-  "must_fail": 202,
+  "generated": "2026-12-27 22:52 UTC",
+  "listed": 357,
+  "ok": 357,
+  "must_fail": 224,
   "clean": 35
  },
  "titles": {
@@ -4023,6 +4023,78 @@
     "MAN-01"
    ],
    "should_fail": []
+  },
+  {
+   "name": "RiskRCA",
+   "url": "https://riskrca-open.vercel.app/riskrca",
+   "score": 0,
+   "must_fail": [
+    "MAN-01",
+    "MAN-02"
+   ],
+   "should_fail": []
+  },
+  {
+   "name": "TableProof",
+   "url": "https://viveking21.github.io/tableproof/tableproof",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "ClearRent",
+   "url": "https://clearrent-hub-oaw.satinfable128.chatgpt.site/clearrent_hub",
+   "score": 87,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07",
+    "NET-12"
+   ]
+  },
+  {
+   "name": "LocalRig",
+   "url": "https://su1less.github.io/localrig-agentic-web/localrig",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "SQL-Guard Agentic Hub",
+   "url": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/sql_guard",
+   "score": 35,
+   "must_fail": [
+    "MAN-05",
+    "URL-01"
+   ],
+   "should_fail": [
+    "MAN-08"
+   ]
+  },
+  {
+   "name": "Still Open",
+   "url": "https://still-open-als.pages.dev/still_open",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
   }
  ]
 }

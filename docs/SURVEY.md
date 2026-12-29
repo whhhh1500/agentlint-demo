@@ -1,27 +1,27 @@
-# Survey of the listed agentic websites (2026-12-27 22:52 UTC)
+# Survey of the listed agentic websites (2026-12-29 02:24 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **357**; reachable and parsed: **357**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **224**
+- Networks listed: **363**; reachable and parsed: **363**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **230**
 - Clean (no failure or warning): **35**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-06 | Every agent has a function description and a tools list | 213 |
-| NET-08 | No server-only executable tools | 204 |
-| NET-07 | Callable agents expose JSON Schema inputs | 201 |
-| NET-12 | The front agent knows what to do when another site runs it | 187 |
+| NET-06 | Every agent has a function description and a tools list | 217 |
+| NET-08 | No server-only executable tools | 208 |
+| NET-07 | Callable agents expose JSON Schema inputs | 205 |
+| NET-12 | The front agent knows what to do when another site runs it | 189 |
 | NET-10 | At least two agents (front agent plus a specialist) | 61 |
-| MAN-08 | Peer policy is closed with explicit allowed peers | 30 |
+| MAN-08 | Peer policy is closed with explicit allowed peers | 31 |
 | BRG-01 | The action bridge page loads for callers | 9 |
 | NET-04 | The network passes the reference runtime's validator | 9 |
 | LNK-02 | links.json bindings point to valid peer-network URLs | 7 |
+| MAN-02 | Other origins can read agent-manifest.json (CORS) | 5 |
 | MAN-03 | agent-manifest.json is valid JSON | 5 |
-| MAN-02 | Other origins can read agent-manifest.json (CORS) | 4 |
-| LNK-01 | links.json is published and readable by other origins | 3 |
+| MAN-01 | agent-manifest.json is published at the site base | 4 |
 
 ## Per site
 
@@ -29,12 +29,14 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 |---|---|---|---|
 | [RecallDesk](https://webinstudio-plugins.github.io/recalldesk/recall_desk) | 0 | MAN-01, MAN-02 | — |
 | [Webin Agentic Intel Hub](https://webinstudio-plugins.github.io/webin-agentic-web-hub/webin_intel_hub) | 0 | MAN-01, MAN-02 | — |
+| [RiskRCA](https://riskrca-open.vercel.app/riskrca) | 0 | MAN-01, MAN-02 | — |
 | [EUComplianceMesh (EUFlow XRechnung 3.0.2 × CRAGuard ENISA 24h)](https://ngrey9.github.io/eu-compliance-agentic-web/invoice-node/networks/invoice_compliance) | 5 | MAN-01 | — |
 | [PranaYoga Specialist](https://pranayoga-specialist.ai.studio/agents/prana-yoga) | 10 | MAN-02, MAN-03 | — |
 | [BioLab 12](https://biolab-12.ai.studio/agents/biolab12) | 10 | MAN-02, MAN-03 | — |
 | [SciLab 12](https://scilab-12-368646961693.asia-southeast1.run.app/agents/scilab12) | 15 | MAN-03 | — |
 | [A1 NEET Mastery CBT](https://a1-neet-mastery-cbt.ai.studio/agents/a1-neet-cbt) | 15 | MAN-03 | — |
 | [Study AI](https://study-ai-3195.ai.studio/agents/study-ai) | 15 | MAN-03 | — |
+| [SQL-Guard Agentic Hub](https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/sql_guard) | 35 | MAN-05, URL-01 | MAN-08 |
 | [SVA Open Agentic Web Node](https://eyeoverthink.github.io/sva-agentic-web/sva_verifier_hub) | 80 | MAN-06, NET-04 | BRG-01, LNK-02, MAN-08, NET-07, NET-12, NET-13 |
 | [BEZEN Reader](https://bezen-reader.netlify.app/bezen_reader) | 83 | NET-06, NET-08 | BRG-01, MAN-08, NET-07, NET-12 |
 | [Benchmark Lens](https://benchmark-lens-app.vercel.app/agents/benchmark_lens) | 83 | MAN-06, NET-08 | MAN-08, NET-07, NET-12, NET-13 |
@@ -152,6 +154,8 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [StackTrim](https://ttth001.github.io/stacktrim/stacktrim_desk) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [RigForge Open](https://zuhalsicimkaradavut.com/rigforge-open/rigforge_architect) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [FinTruth Peer](https://fintruth-peer.vercel.app/fintruth_peer) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [TableProof](https://viveking21.github.io/tableproof/tableproof) | 87 | NET-06, NET-08 | NET-07, NET-12 |
+| [ClearRent](https://clearrent-hub-oaw.satinfable128.chatgpt.site/clearrent_hub) | 87 | NET-06, NET-08 | NET-07, NET-12 |
 | [AegisWeave](https://pecopeko.github.io/aegisweave/aegisweave_hub) | 88 | NET-04 | BRG-01, LNK-02, MAN-08, NET-12 |
 | [Rayo](https://akshit9162.github.io/rayo/rayo) | 88 | NET-06, NET-08 | NET-07 |
 | [Jeonse Guard · 보증금 지킴이](https://jeonse-guard.pages.dev/jeonse_guard) | 88 | NET-06, NET-08 | NET-07 |
@@ -238,6 +242,8 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Asli ya Nakli?](https://mrityunjay1199.github.io/asli-ya-nakli-web/asli_ya_nakli) | 88 | NET-06, NET-08 | NET-07 |
 | [LedgerPeer Diligence Desk](https://ledgerpeer-desk.vercel.app/ledgerpeer_desk) | 88 | NET-06, NET-08 | NET-07 |
 | [Faint Signal](https://faint-signal.vercel.app/faint_signal) | 88 | NET-06, NET-08 | NET-07 |
+| [LocalRig](https://su1less.github.io/localrig-agentic-web/localrig) | 88 | NET-06, NET-08 | NET-07 |
+| [Still Open](https://still-open-als.pages.dev/still_open) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [Redwharf Couriers](https://porden-courier.vercel.app/courier) | 90 | MAN-07 | MAN-08, NET-10, NET-12 |
