@@ -1793,53 +1793,42 @@
  {
   "name": "BlindMesh Candidate Vault Hub",
   "url": "https://blindmesh-hub.kaosbey21.workers.dev/blindmesh_hub",
-  "score": 88,
+  "score": 0,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "MAN-01",
+   "MAN-02"
   ],
-  "should_fail": [
-   "NET-07"
-  ]
+  "should_fail": []
  },
  {
   "name": "Aurora Systems Careers (BlindMesh)",
   "url": "https://blindmesh-aurora.kaosbey21.workers.dev/aurora_careers",
-  "score": 87,
+  "score": 0,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "MAN-01",
+   "MAN-02"
   ],
-  "should_fail": [
-   "NET-07",
-   "NET-12"
-  ]
+  "should_fail": []
  },
  {
   "name": "Helio Climate Tech Careers (BlindMesh)",
   "url": "https://blindmesh-helio.kaosbey21.workers.dev/helio_careers",
-  "score": 87,
+  "score": 0,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "MAN-01",
+   "MAN-02"
   ],
-  "should_fail": [
-   "NET-07",
-   "NET-12"
-  ]
+  "should_fail": []
  },
  {
   "name": "Mirage Labs Careers \u2014 Red-Team Peer (BlindMesh)",
   "url": "https://blindmesh-mirage.kaosbey21.workers.dev/mirage_careers",
-  "score": 87,
+  "score": 0,
   "must_fail": [
-   "NET-06",
-   "NET-08"
+   "MAN-01",
+   "MAN-02"
   ],
-  "should_fail": [
-   "NET-07",
-   "NET-12"
-  ]
+  "should_fail": []
  },
  {
   "name": "AgentTrust",
@@ -3933,6 +3922,19 @@
   ]
  },
  {
+  "name": "ProofGate Desk",
+  "url": "https://zuhalsicimkaradavut.com/proofgate-desk/proofgate_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
   "name": "FinTruth Peer",
   "url": "https://fintruth-peer.vercel.app/fintruth_peer",
   "score": 87,
@@ -3977,6 +3979,31 @@
    "MAN-01"
   ],
   "should_fail": []
+ },
+ {
+  "name": "RunWeave",
+  "url": "https://runweave-zac.pages.dev/runweave",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "RouteWeave",
+  "url": "https://routeweave-zac.pages.dev/routeweave",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
  },
  {
   "name": "RiskRCA",
@@ -4048,6 +4075,751 @@
   ],
   "should_fail": [
    "NET-07"
+  ]
+ },
+ {
+  "name": "Refund Desk",
+  "url": "https://refund-desk.a-ryan-1.workers.dev/refund_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Northgate Outfitters Returns",
+  "url": "https://northgate-returns.a-ryan-1.workers.dev/northgate_returns",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Alder & Pine Returns",
+  "url": "https://alder-pine-returns.a-ryan-1.workers.dev/alder_pine_returns",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Leave Word",
+  "url": "https://leaveword.pages.dev/leave_word",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Relay Desk",
+  "url": "https://relay-desk.sayfcloud.com/handoff",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Material Rescue",
+  "url": "https://material-rescue-production.up.railway.app/buyer_rescue",
+  "score": 83,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "BRG-01",
+   "MAN-08",
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Next of Kin",
+  "url": "https://next-of-kin-india.netlify.app/next_of_kin",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Neuramance Verify",
+  "url": "https://verify.neuramance.com/neuramance_verify",
+  "score": 95,
+  "must_fail": [],
+  "should_fail": [
+   "MAN-08",
+   "NET-11",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Tally Plate",
+  "url": "https://d1bza2f3po9ywo.cloudfront.net/tally_plate",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Sri Meenakshi Temple Visitor Portal",
+  "url": "https://brseeni.github.io/madurai-agentic/temple/meenakshi_temple",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10"
+  ]
+ },
+ {
+  "name": "Madurai Heritage Guides",
+  "url": "https://brseeni.github.io/madurai-agentic/guides/meenakshi_heritage_guides",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Sri Meenakshi Residency",
+  "url": "https://brseeni.github.io/madurai-agentic/residency/meenakshi_residency",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10"
+  ]
+ },
+ {
+  "name": "Sri Meenakshi Transport",
+  "url": "https://brseeni.github.io/madurai-agentic/transport/meenakshi_transport",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10"
+  ]
+ },
+ {
+  "name": "MissionBench",
+  "url": "https://ethansawyerpgh-collab.github.io/missionbench/missionbench_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Hudson Paws Lodge (PawPass)",
+  "url": "https://pawpass-lodge-clns.pages.dev/hudson_paws_lodge",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Riverside Animal Clinic (PawPass)",
+  "url": "https://pawpass-clinic-wlcs.pages.dev/riverside_clinic",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Suds & Snips (PawPass)",
+  "url": "https://pawpass-groomer-fxgt.pages.dev/suds_and_snips",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "TaniPlan",
+  "url": "https://taniplan.loc.cc/taniplan",
+  "score": 78,
+  "must_fail": [
+   "NET-04",
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "BRG-01",
+   "MAN-08",
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Daylight",
+  "url": "https://daylight-811.pages.dev/daylight_clearance",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Redline Grid (Daylight Energy Peer)",
+  "url": "https://redline-grid.pages.dev/redline_grid",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "BlueConduit (Daylight Water & Fiber Peer)",
+  "url": "https://blueconduit-water.pages.dev/blueconduit_water",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "LocalSupply Mesh + OAW-DevTools",
+  "url": "https://solxnp.github.io/localsupply-mesh/localsupply_buyer_hub",
+  "score": 85,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "MAN-08",
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "RoastCraft Studio (LocalSupply Mesh Peer)",
+  "url": "https://solxnp.github.io/localsupply-mesh/peers/roastcraft/roastcraft_studio",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "GreenBox Works (LocalSupply Mesh Peer)",
+  "url": "https://solxnp.github.io/localsupply-mesh/peers/greenbox/greenbox_works",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "SwiftBike Local (LocalSupply Mesh Peer)",
+  "url": "https://solxnp.github.io/localsupply-mesh/peers/swiftbike/swiftbike_local",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Ask the House",
+  "url": "https://ask-the-house.vercel.app/confessing_house",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Hearthkey Rentals (Ask the House partner)",
+  "url": "https://hearthkey-rentals.vercel.app/hearthkey_rentals",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "LandedGate Export Quote Studio",
+  "url": "https://landedgate.pages.dev/landedgate_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "LandedGate Corridor Rules Oracle",
+  "url": "https://landedgate-corridor.pages.dev/corridor_rules",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "PacificLine Freight Peer",
+  "url": "https://landedgate-freight.pages.dev/freight_peer",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "My Way In (\u092e\u0947\u0930\u093e \u0930\u093e\u0938\u094d\u0924\u093e)",
+  "url": "https://my-way-in.onrender.com/my_way_in",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "ClearMark Desk",
+  "url": "https://lucassesd.github.io/clearmark-desk/clearmark_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "SQL-Guard Agentic Hub",
+  "url": "https://kubatbekovuson57-cmd.github.io/agentic-sql-guard/sql_guard",
+  "score": 35,
+  "must_fail": [
+   "MAN-05",
+   "URL-01"
+  ],
+  "should_fail": [
+   "MAN-08"
+  ]
+ },
+ {
+  "name": "VibePreflight Agentic Security Studio",
+  "url": "https://dvqn-neyugn.github.io/vibepreflight-agentic/vibepreflight_auditor",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Wayfarer Oasis",
+  "url": "https://wayfareroasis.org/wayfarer_oasis",
+  "score": 93,
+  "must_fail": [],
+  "should_fail": [
+   "NET-06",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "A Hundred Like You",
+  "url": "https://a-hundred.like-you.workers.dev/people_like",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "NET-10",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "The evidence desk of A Hundred Like You",
+  "url": "https://evidence.like-you.workers.dev/evidence",
+  "score": 93,
+  "must_fail": [],
+  "should_fail": [
+   "NET-06",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "The recovery desk of A Hundred Like You",
+  "url": "https://recovery.like-you.workers.dev/recovery",
+  "score": 93,
+  "must_fail": [],
+  "should_fail": [
+   "NET-06",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Patok (EU Importer Screening Desk)",
+  "url": "https://patok.faizzz.web.id/patok_importer",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Patok Co-op Private Vault",
+  "url": "https://patok-coop.faizzz.web.id/patok_coop",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Patok Forest Reference Node",
+  "url": "https://patok-forest.faizzz.web.id/patok_forest",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "GuardRail CI (Open Agentic Web Edition)",
+  "url": "https://qinshihuangtheconqueror.github.io/guardrail-agentic-web/guardrail_ci",
+  "score": 97,
+  "must_fail": [],
+  "should_fail": [
+   "MAN-08",
+   "NET-10"
+  ]
+ },
+ {
+  "name": "CompeteMesh",
+  "url": "https://competemesh.pages.dev/competemesh",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "ClauseShield",
+  "url": "https://hxhfuudd-ship-it.github.io/clauseshield/clauseshield",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "MerchantProof",
+  "url": "https://harshavardhankotu.github.io/merchant-proof/merchant_proof",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "FPGA SIM Agent lab",
+  "url": "https://fpga-sim.scriptorium.cc/fpga_lab",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "GrantPilot Desk",
+  "url": "https://moorod.github.io/grantpilot-desk/grantpilot_desk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Eighty Hours: Open Ledger",
+  "url": "https://ohl-hours-wallet.pages.dev/hours_wallet",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "MergeBrief",
+  "url": "https://mergebrief.vercel.app/mergebrief",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "PortDesk",
+  "url": "https://keyrook-labs.github.io/portdesk/portdesk",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "HarborQuote",
+  "url": "https://harborquote-peer.pages.dev/harborquote",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "BeaconGrid",
+  "url": "https://keyrook-labs.github.io/beacongrid/beacongrid",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Fieldcraft Optical Bench",
+  "url": "https://fieldcraft-optical.pages.dev/fieldcraft",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "VoxVow",
+  "url": "https://voxvow.github.io/voxvow_creator",
+  "score": 98,
+  "must_fail": [],
+  "should_fail": [
+   "NET-12"
+  ]
+ },
+ {
+  "name": "CivicLaunch",
+  "url": "https://civiclaunch.pages.dev/civiclaunch_planner",
+  "score": 88,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07"
+  ]
+ },
+ {
+  "name": "Zoning desk (CivicLaunch)",
+  "url": "https://civiclaunch-zoning.pages.dev/nyc_zoning_cafe_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Buildings desk (CivicLaunch)",
+  "url": "https://civiclaunch-buildings.pages.dev/nyc_buildings_cafe_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Fire safety desk (CivicLaunch)",
+  "url": "https://civiclaunch-fire.pages.dev/nyc_fire_cafe_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "Food safety desk (CivicLaunch)",
+  "url": "https://civiclaunch-health.pages.dev/nyc_health_cafe_desk",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "FourBis Relay",
+  "url": "https://fourbis.github.io/4bis.relay-showcase/agent/relay",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "R7 Agentic Trust Mesh (Coordinator)",
+  "url": "https://r7ai.xyz/agentic/r7_trust_mesh",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
+  ]
+ },
+ {
+  "name": "PQC-Radar TLS 1.3 ML-KEM Peer Node",
+  "url": "https://pqc.r7ai.xyz/agentic/pqc_radar_peer",
+  "score": 87,
+  "must_fail": [
+   "NET-06",
+   "NET-08"
+  ],
+  "should_fail": [
+   "NET-07",
+   "NET-12"
   ]
  }
 ]
