@@ -1,19 +1,19 @@
-# Survey of the listed agentic websites (2026-12-30 00:37 UTC)
+# Survey of the listed agentic websites (2026-12-31 00:29 UTC)
 
 AgentLint CLI run on every network in [agentic_websites.md](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
-- Networks listed: **428**; reachable and parsed: **428**; errors/timeouts: **0**
-- Fail at least one MUST check (not Stage One conformant): **283**
+- Networks listed: **437**; reachable and parsed: **437**; errors/timeouts: **0**
+- Fail at least one MUST check (not Stage One conformant): **291**
 - Clean (no failure or warning): **35**
 
 ## Most common findings
 
 | Check | What it means | Sites |
 |---|---|---|
-| NET-06 | Every agent has a function description and a tools list | 268 |
-| NET-08 | No server-only executable tools | 256 |
-| NET-07 | Callable agents expose JSON Schema inputs | 253 |
-| NET-12 | The front agent knows what to do when another site runs it | 219 |
+| NET-06 | Every agent has a function description and a tools list | 276 |
+| NET-08 | No server-only executable tools | 264 |
+| NET-07 | Callable agents expose JSON Schema inputs | 261 |
+| NET-12 | The front agent knows what to do when another site runs it | 220 |
 | NET-10 | At least two agents (front agent plus a specialist) | 67 |
 | MAN-08 | Peer policy is closed with explicit allowed peers | 37 |
 | BRG-01 | The action bridge page loads for callers | 11 |
@@ -297,6 +297,14 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [HarborQuote](https://harborquote-peer.pages.dev/harborquote) | 88 | NET-06, NET-08 | NET-07 |
 | [BeaconGrid](https://keyrook-labs.github.io/beacongrid/beacongrid) | 88 | NET-06, NET-08 | NET-07 |
 | [CivicLaunch](https://civiclaunch.pages.dev/civiclaunch_planner) | 88 | NET-06, NET-08 | NET-07 |
+| [Hanoi Trip](https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory) | 88 | NET-06, NET-08 | NET-07 |
+| [Hanoi Stays](https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays) | 88 | NET-06, NET-08 | NET-07 |
+| [Hanoi Footsteps](https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps) | 88 | NET-06, NET-08 | NET-07 |
+| [Hanoi Eats](https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats) | 88 | NET-06, NET-08 | NET-07 |
+| [Hanoi Events](https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events) | 88 | NET-06, NET-08 | NET-07 |
+| [AndesPack Industrial Plant — Byproduct Ledger (SymbioMesh)](https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger) | 88 | NET-06, NET-08 | NET-07 |
+| [CircLab Valorizer Hub (SymbioMesh Peer)](https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub) | 88 | NET-06, NET-08 | NET-07 |
+| [VerdeHaul Green Freight & Compliance (SymbioMesh Peer)](https://symbiomesh-freight.vercel.app/verdehaul_green_freight) | 88 | NET-06, NET-08 | NET-07 |
 | [FlightRights Desk](https://xianshishiyitouzhu-blip.github.io/flight-rights-desk/flight_rights_desk) | 90 | NET-04 | LNK-02, MAN-08, NET-12 |
 | [AccordWeb](https://ayodejierioluwa.github.io/accordweb/accord_guardian) | 90 | NET-04 | BRG-01, LNK-02, NET-12 |
 | [Redwharf Couriers](https://porden-courier.vercel.app/courier) | 90 | MAN-07 | MAN-08, NET-10, NET-12 |
@@ -420,6 +428,7 @@ AgentLint CLI run on every network in [agentic_websites.md](https://github.com/c
 | [Sri Meenakshi Transport](https://brseeni.github.io/madurai-agentic/transport/meenakshi_transport) | 98 | — | NET-10 |
 | [FPGA SIM Agent lab](https://fpga-sim.scriptorium.cc/fpga_lab) | 98 | — | NET-12 |
 | [VoxVow](https://voxvow.github.io/voxvow_creator) | 98 | — | NET-12 |
+| [PoorBoyAI — PB on the Open Agentic Web](https://poorboyai.com/agents/poorboyai) | 98 | — | NET-12 |
 | [Shutdown Clerk](https://shutdown-clerk.pages.dev/shutdown_clerk) | 100 | — | — |
 | [Plainly (agentic edition)](https://sainath998.github.io/plainly-agent/plainly_document_helper) | 100 | — | — |
 | [Three Numbers](https://ledenti.github.io/trois-nombres/three_numbers) | 100 | — | — |

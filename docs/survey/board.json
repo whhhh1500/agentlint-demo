@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-30 00:37 UTC",
+ "generated": "2026-12-31 00:29 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
-  "listed": 428,
-  "ok": 428,
-  "must_fail": 283,
+  "listed": 437,
+  "ok": 437,
+  "must_fail": 291,
   "clean": 35
  },
  "previous": {
-  "generated": "2026-12-29 02:24 UTC",
-  "listed": 363,
-  "ok": 363,
-  "must_fail": 230,
+  "generated": "2026-12-30 00:37 UTC",
+  "listed": 428,
+  "ok": 428,
+  "must_fail": 283,
   "clean": 35
  },
  "titles": {
@@ -4866,6 +4866,111 @@
    "should_fail": [
     "NET-07",
     "NET-12"
+   ]
+  },
+  {
+   "name": "Hanoi Trip",
+   "url": "https://hanoi-trip.hanoi-trip-agentic-web.workers.dev/hanoi_directory",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Hanoi Stays",
+   "url": "https://hanoi-stays.hanoi-trip-agentic-web.workers.dev/hanoi_stays",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Hanoi Footsteps",
+   "url": "https://hanoi-footsteps.hanoi-trip-agentic-web.workers.dev/hanoi_footsteps",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Hanoi Eats",
+   "url": "https://hanoi-eats.hanoi-trip-agentic-web.workers.dev/hanoi_eats",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "Hanoi Events",
+   "url": "https://hanoi-events.hanoi-trip-agentic-web.workers.dev/hanoi_events",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "PoorBoyAI — PB on the Open Agentic Web",
+   "url": "https://poorboyai.com/agents/poorboyai",
+   "score": 98,
+   "must_fail": [],
+   "should_fail": [
+    "NET-12"
+   ]
+  },
+  {
+   "name": "AndesPack Industrial Plant — Byproduct Ledger (SymbioMesh)",
+   "url": "https://symbiomesh-plant.vercel.app/andespack_byproduct_ledger",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "CircLab Valorizer Hub (SymbioMesh Peer)",
+   "url": "https://symbiomesh-valorizer.vercel.app/circlab_valorizer_hub",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
+   ]
+  },
+  {
+   "name": "VerdeHaul Green Freight & Compliance (SymbioMesh Peer)",
+   "url": "https://symbiomesh-freight.vercel.app/verdehaul_green_freight",
+   "score": 88,
+   "must_fail": [
+    "NET-06",
+    "NET-08"
+   ],
+   "should_fail": [
+    "NET-07"
    ]
   }
  ]
