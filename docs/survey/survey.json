@@ -2773,14 +2773,13 @@
  {
   "name": "Flight Rights Desk + Second Opinion Lab",
   "url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
-  "score": 87,
+  "score": 88,
   "must_fail": [
    "NET-06",
    "NET-08"
   ],
   "should_fail": [
-   "NET-07",
-   "NET-12"
+   "NET-07"
   ]
  },
  {
@@ -3376,10 +3375,8 @@
  {
   "name": "SameDayDesk Agentic Conformance Network",
   "url": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/samedaydesk_conformance",
-  "score": 93,
-  "must_fail": [
-   "NET-09"
-  ],
+  "score": 98,
+  "must_fail": [],
   "should_fail": [
    "NET-12"
   ]
@@ -3803,9 +3800,10 @@
  {
   "name": "Sillage",
   "url": "https://sillage-fragrance-finder.netlify.app/sillage_advisor",
-  "score": 97,
+  "score": 93,
   "must_fail": [],
   "should_fail": [
+   "LNK-01",
    "NET-10",
    "NET-12"
   ]
@@ -4638,13 +4636,14 @@
  {
   "name": "Eighty Hours: Open Ledger",
   "url": "https://ohl-hours-wallet.pages.dev/hours_wallet",
-  "score": 88,
+  "score": 87,
   "must_fail": [
    "NET-06",
    "NET-08"
   ],
   "should_fail": [
-   "NET-07"
+   "NET-07",
+   "NET-12"
   ]
  },
  {

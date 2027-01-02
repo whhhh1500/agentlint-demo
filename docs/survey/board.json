@@ -1,17 +1,17 @@
 {
- "generated": "2027-01-01 00:32 UTC",
+ "generated": "2027-01-02 00:43 UTC",
  "source": "https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md",
  "summary": {
   "listed": 484,
   "ok": 484,
-  "must_fail": 337,
+  "must_fail": 336,
   "clean": 35
  },
  "previous": {
-  "generated": "2026-12-31 00:29 UTC",
-  "listed": 437,
-  "ok": 437,
-  "must_fail": 291,
+  "generated": "2027-01-01 00:32 UTC",
+  "listed": 484,
+  "ok": 484,
+  "must_fail": 337,
   "clean": 35
  },
  "titles": {
@@ -2819,14 +2819,13 @@
   {
    "name": "Flight Rights Desk + Second Opinion Lab",
    "url": "https://leesm9840.github.io/flight-rights-desk/flight_rights_desk",
-   "score": 87,
+   "score": 88,
    "must_fail": [
     "NET-06",
     "NET-08"
    ],
    "should_fail": [
-    "NET-07",
-    "NET-12"
+    "NET-07"
    ]
   },
   {
@@ -3422,10 +3421,8 @@
   {
    "name": "SameDayDesk Agentic Conformance Network",
    "url": "https://samedaydesk-agentic-conformance-network-production.up.railway.app/samedaydesk_conformance",
-   "score": 93,
-   "must_fail": [
-    "NET-09"
-   ],
+   "score": 98,
+   "must_fail": [],
    "should_fail": [
     "NET-12"
    ]
@@ -3849,9 +3846,10 @@
   {
    "name": "Sillage",
    "url": "https://sillage-fragrance-finder.netlify.app/sillage_advisor",
-   "score": 97,
+   "score": 93,
    "must_fail": [],
    "should_fail": [
+    "LNK-01",
     "NET-10",
     "NET-12"
    ]
@@ -4684,13 +4682,14 @@
   {
    "name": "Eighty Hours: Open Ledger",
    "url": "https://ohl-hours-wallet.pages.dev/hours_wallet",
-   "score": 88,
+   "score": 87,
    "must_fail": [
     "NET-06",
     "NET-08"
    ],
    "should_fail": [
-    "NET-07"
+    "NET-07",
+    "NET-12"
    ]
   },
   {
